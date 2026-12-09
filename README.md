@@ -4,37 +4,25 @@
 
 ## 目录
 
-- `configs/`：客户端配置文件。
-- `rules/clash/`：Clash/Mihomo 本地规则快照。
-- `rules/quantumultx/`：Quantumult X 本地规则快照。
-- `rules/loon/`：Loon 本地规则快照。
-- `icons/`：配置使用的策略组图标。
-- `scripts/`：规则和图标更新脚本。
+| 目录 | 内容 |
+|---|---|
+| `configs/` | `clash.yaml`、`quantumultx.conf`、`loon.lcf` |
+| `rules/` | 各客户端规则快照 |
+| `icons/` | 策略组图标 |
+| `scripts/` | 规则与图标更新脚本 |
 
-## 更新规则
+## 规则来源
 
-```bash
-bash scripts/fetch-rules.sh
-```
+- **Clash、Quantumult X**：配置引用本仓库 `rules/` 下的快照，由脚本从上游抓取维护。
+- **Loon**：配置直接引用第三方远程规则（kelee），本仓库仅保留一份备份快照。
 
-规则主源为 [MultiClientProxyCore](https://github.com/Valiumlove/MultiClientProxyCore)，脚本只抓取本仓库正在使用、且上游提供对应格式的规则，不会下载整个上游仓库。Clash 的 `ChinaDomain`、`ChinaIp`、`Meta`、`Muse` 另有独立上游，详见 [`rules/README.md`](rules/README.md)。
+文件清单、上游对应关系与更新细节见 [`rules/README.md`](rules/README.md)。
 
-Quantumult X 与 Loon 的 Meta 规则另从 [lizimeng996/quantumult-x-meta-rules](https://github.com/lizimeng996/quantumult-x-meta-rules) 拉取，作为补充源；不会与主源的规则自动合并。ChinaMax、LAN/区域拆分及其他未纳入脚本的自定义规则保持不变。
-
-脚本会先下载并检查所有规则，全部通过后才写入本地文件；下载或校验失败时不会开始替换。规则更新不会改写 `configs/` 中的配置 URL。
-
-## 更新图标
+## 更新
 
 ```bash
-bash scripts/fetch-icons.sh
+bash scripts/fetch-rules.sh   # 更新规则快照
+bash scripts/fetch-icons.sh   # 更新图标
 ```
 
-只更新 `icons/` 下现有图标。其他插件、脚本和 GeoIP 资源不由此脚本管理。
-
-## 注意事项
-
-- 更新后请检查 `git diff`，确认规则变化符合预期，再提交或部署。
-- 上游规则可能汇集多个来源；保留文件头的来源与许可信息，并遵守相应许可证。
-- 本地快照供配置引用和审阅使用；客户端的远程规则 URL 是否切换为本仓库地址需自行决定，本项目更新脚本不会替你改配置。
-
-更多规则文件说明见 [`rules/README.md`](rules/README.md)。
+更新后先看 `git diff` 确认变化，再提交。上游规则汇集多个来源，请保留文件头里的来源与许可信息。

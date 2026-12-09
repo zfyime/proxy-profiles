@@ -1,19 +1,24 @@
 # 本地规则集
 
-主要来源为 [Valiumlove/MultiClientProxyCore](https://github.com/Valiumlove/MultiClientProxyCore)，
-仅拉取本仓库已有且上游提供的规则，不同步整个上游目录。
-Quantumult X 与 Loon 的 Meta 规则作为补充，来自 [lizimeng996/quantumult-x-meta-rules](https://github.com/lizimeng996/quantumult-x-meta-rules)。
-Clash 的 `ChinaDomain`/`ChinaIp`/`Meta`/`Muse` 另有独立上游，详见下表。
+本目录保存各客户端配置所用的规则快照。来源分三类：主源 [Valiumlove/MultiClientProxyCore](https://github.com/Valiumlove/MultiClientProxyCore)、若干独立上游，以及少量手工维护的自定义规则。
+
+脚本只拉取本仓库已有、且上游提供对应格式的规则，不同步整个上游目录。
 
 ## 目录
 
-| 目录 | 用途 | 格式 |
-|---|---|---|
-| `clash/` | `clash.yaml` 的 `rule-providers` | Clash `payload` YAML |
-| `quantumultx/` | `QuantumultX.conf` 的 `[filter_remote]` | QX `.list` |
-| `loon/` | Loon 规则快照 | Loon `.lsr` 规则文本 |
+| 目录 | 用途 | 格式 | 是否被配置引用 |
+|---|---|---|---|
+| `clash/` | `clash.yaml` 的 `rule-providers` | Clash `payload` YAML | 是 |
+| `quantumultx/` | `quantumultx.conf` 的 `[filter_remote]` | QX `.list` | 是 |
+| `loon/` | Loon 规则备份快照 | Loon `.lsr` / `.list` | 否，见下文 |
 
 ## Clash 规则（17 个）
+
+`configs/clash.yaml` 的 17 个 `rule-providers` 全部指向本目录文件的 raw 地址：
+
+```
+https://raw.githubusercontent.com/zfyime/proxy-profiles/main/rules/clash/<文件名>.yaml
+```
 
 以下 13 个来自 MultiClientProxyCore：
 
@@ -42,16 +47,28 @@ Clash 的 `ChinaDomain`/`ChinaIp`/`Meta`/`Muse` 另有独立上游，详见下�
 | `Meta.yaml` | [MetaCubeX/meta-rules-dat](https://github.com/MetaCubeX/meta-rules-dat) `geosite/classical/meta.yaml` | |
 | `Muse.yaml` | [jinxinkai/clash-ai-rules](https://github.com/jinxinkai/clash-ai-rules) | |
 
-> `Reject` 与 Clash 版 `Talkatone` 已移除。Loon 的 Talkatone 仍使用
-> `configs/loon.lcf` 中的远程地址，与本目录无关。
+## QuantumultX 规则（16 个）
 
-## QuantumultX 规则
+`configs/quantumultx.conf` 的 `[filter_remote]` 共 16 条，全部指向本仓库 `rules/quantumultx/`。
 
 `Anthropic` `AppStore` `Apple` `China` `ChinaIPs` `Gemini` `GitHub` `Google`
-`Microsoft` `OpenAI` `PayPal` `Telegram` `Twitter` `WeChat` `YouTube`，
-另有 `Meta.list` 补充规则。所有规则文件平铺在各自客户端目录下，不使用 `extras/` 子目录。
+`Microsoft` `OpenAI` `PayPal` `Telegram` `Twitter` `WeChat` `YouTube`
+来自 MultiClientProxyCore；`Meta.list` 来自
+[lizimeng996/quantumult-x-meta-rules](https://github.com/lizimeng996/quantumult-x-meta-rules) 作补充。
 
-上游文件头包含 `# UPDATED:`，可用于判断规则新鲜度。
+策略名以 `quantumultx.conf` 中的 `force-policy` 为准，规则文件内的策略名不参与生效。
+
+## Loon 规则（备份）
+
+`configs/loon.lcf` 的 `[Remote Rule]` 直接引用第三方远程规则（主要来自 `kelee.one`），并含一条 `lizimeng996` 的 Meta。kelee 的规则维护频繁，因此 Loon 保持远程引用，不由本仓库接管；kelee 禁止私自抓取，本地也不保留其副本。
+
+`rules/loon/` 是从主源抓取的**备份快照**，内容与 kelee 的规则不是同一套，当前不被 `loon.lcf` 引用，仅在远程源不可用时作为可切换的替代。
+
+| 文件 | 来源 |
+|---|---|
+| `AppStore.lsr` `Apple.lsr` `Google.lsr` `Microsoft.lsr` `PayPal.lsr` `Telegram.lsr` `Twitter.lsr` `YouTube.lsr` | MultiClientProxyCore |
+| `Meta.list` | lizimeng996/quantumult-x-meta-rules |
+| `AI.lsr` `ChinaMax.lsr` `LAN_SPLITTER.lsr` `REGION_SPLITTER.lsr` | 手工维护，不由脚本更新 |
 
 ## 更新规则
 
@@ -61,14 +78,21 @@ Clash 的 `ChinaDomain`/`ChinaIp`/`Meta`/`Muse` 另有独立上游，详见下�
 bash scripts/fetch-rules.sh
 ```
 
-脚本更新本仓库全部 Clash 规则（含上述 6 个独立上游文件）、Quantumult X 和 Loon 规则，以及 QX/Loon 的 Meta 补充规则；所有下载都通过格式校验后才会替换本地文件，任一下载失败则整体中止、不替换。
-自定义规则和上游没有对应项的文件（例如 AI、ChinaMax、LAN_SPLITTER、REGION_SPLITTER）保持不变。
-更新不会修改 `configs/` 中的配置文件或 URL。图标使用 `bash scripts/fetch-icons.sh` 单独更新。
-上游规则包含多个来源及不同许可证声明，发布或再分发时请保留文件中的来源/许可头并遵守上游说明。
+- 更新 Clash、Quantumult X 以及 Loon 备份快照的全部规则，含上述 4 个独立上游文件和 QX/Loon 的 Meta 补充规则。
+- 所有下载都通过格式校验后才会替换本地文件；任一下载失败则整体中止、不替换。
+- 手工维护、上游没有对应项的文件（`AI`、`ChinaMax`、`LAN_SPLITTER`、`REGION_SPLITTER`）保持不变。
+- 脚本不改写 `configs/` 中的配置或 URL。由于 Clash 与 QX 的配置已指向本仓库，更新快照并推送后，两端的远程规则会自动跟进；Loon 的远程规则不受影响。
+- 图标使用 `bash scripts/fetch-icons.sh` 单独更新。
+
+上游文件头包含 `# UPDATED:`，可用于判断规则新鲜度。
+
+上游规则汇集多个来源及不同许可证声明，发布或再分发时请保留文件中的来源/许可头并遵守上游说明。
 
 ## 修改方式
 
-直接编辑对应文件即可。Clash 文件保持结构：
+直接编辑对应文件即可。
+
+Clash 文件保持结构：
 
 ```yaml
 payload:
@@ -76,5 +100,6 @@ payload:
   - DOMAIN,example.com
 ```
 
-QX 文件每行格式为 `类型,值,策略名`，策略名保持原样即可，QX 会以
-`filter_remote` 中的 `force-policy` 覆盖。
+QX 文件每行格式为 `类型,值,策略名`，策略名保持原样，QX 会以 `filter_remote` 中的 `force-policy` 覆盖。
+
+Loon 文件按 Loon `[Remote Rule]` 语法逐行书写，例如 `DOMAIN-SUFFIX,example.com`；`LAN_SPLITTER`、`REGION_SPLITTER` 这类含 `no-resolve` 的条目保持原有写法。
