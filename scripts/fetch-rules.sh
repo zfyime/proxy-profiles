@@ -1,47 +1,111 @@
 #!/usr/bin/env bash
 # 更新本仓库使用的全部规则快照。
-#   - 多数规则来自 MultiClientProxyCore（按本地名:上游名 匹配）。
-#   - Meta（QX/Loon）来自 lizimeng996/quantumult-x-meta-rules。
-#   - CLASH_EXTRA 中的 Clash 规则来自各自独立上游，需显式给出 URL。
+#
+# 抓取顺序：QuantumultX -> Clash -> Loon。每个客户端可配置多个上游来源，
+# 规则条目通过 “来源名” 引用 SOURCES 中的基础 URL；来源名或路径都可直接写成完整 URL。
 # 所有文件先下载校验，全部通过后才替换；任一下载失败则整体中止。
 set -euo pipefail
 
 cd "$(cd "$(dirname "$0")/.." && pwd)"
 
-BASE="https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules"
-META_BASE="https://raw.githubusercontent.com/lizimeng996/quantumult-x-meta-rules/main"
 UA='Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36'
-CURL=(curl -fsSL --connect-timeout 15 --max-time 60 --retry 2 --retry-delay 1 -A "$UA")
+CURL=(curl -fsSL --compressed --connect-timeout 15 --max-time 90 --retry 2 --retry-delay 1 -A "$UA")
 TMP=$(mktemp -d)
 trap 'rm -rf "$TMP"' EXIT
 
-# 本地文件名:上游规则名。
-CLASH_RULES=(
-  'Anthropic:Anthropic' 'Apple:Apple' 'Gemini:Gemini' 'GitHub:GitHub'
-  'Google:Google' 'Lan:Lan' 'Microsoft:Microsoft' 'OpenAI:OpenAI'
-  'PayPal:PayPal' 'Telegram:Telegram' 'TikTok:TikTok' 'Twitter:Twitter'
-  'YouTube:YouTube'
+# 上游来源：名称|基础 URL（目录前缀，不含文件名）。规则条目用名称引用；
+# 也可把来源名直接写成完整的基础 URL。
+SOURCES=(
+  'Multi|https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules'
+  'MetaRules|https://raw.githubusercontent.com/lizimeng996/quantumult-x-meta-rules/main'
+  'MetaCubeX|https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo'
+  'ClashAI|https://raw.githubusercontent.com/jinxinkai/clash-ai-rules/master'
 )
+
+# 规则条目格式：本地文件名|来源|上游相对路径。
+# 新加规则或来源时只改这里，下载与安装会自动跟随。
+
+# Quantumult X -> rules/quantumultx/
 QX_RULES=(
-  'Anthropic:Anthropic' 'AppStore:AppStore' 'Apple:Apple' 'China:China'
-  'ChinaIPs:ChinaIPs' 'Gemini:Gemini' 'GitHub:GitHub' 'Google:Google'
-  'Microsoft:Microsoft' 'OpenAI:OpenAI' 'PayPal:PayPal' 'Telegram:Telegram'
-  'Twitter:Twitter' 'WeChat:WeChat' 'YouTube:YouTube'
+  'Anthropic.list|Multi|QuantumultX/Anthropic.list'
+  'AppStore.list|Multi|QuantumultX/AppStore.list'
+  'Apple.list|Multi|QuantumultX/Apple.list'
+  'China.list|Multi|QuantumultX/China.list'
+  'ChinaIPs.list|Multi|QuantumultX/ChinaIPs.list'
+  'Gemini.list|Multi|QuantumultX/Gemini.list'
+  'GitHub.list|Multi|QuantumultX/GitHub.list'
+  'Google.list|Multi|QuantumultX/Google.list'
+  'Microsoft.list|Multi|QuantumultX/Microsoft.list'
+  'OpenAI.list|Multi|QuantumultX/OpenAI.list'
+  'PayPal.list|Multi|QuantumultX/PayPal.list'
+  'Telegram.list|Multi|QuantumultX/Telegram.list'
+  'Twitter.list|Multi|QuantumultX/Twitter.list'
+  'WeChat.list|Multi|QuantumultX/WeChat.list'
+  'YouTube.list|Multi|QuantumultX/YouTube.list'
+  'Meta.list|MetaRules|QuantumultX/Meta.list'
 )
+
+# Clash/Mihomo -> rules/clash/
+CLASH_RULES=(
+  'Anthropic.yaml|Multi|Mihomo/Anthropic.yaml'
+  'Apple.yaml|Multi|Mihomo/Apple.yaml'
+  'Gemini.yaml|Multi|Mihomo/Gemini.yaml'
+  'GitHub.yaml|Multi|Mihomo/GitHub.yaml'
+  'Google.yaml|Multi|Mihomo/Google.yaml'
+  'Lan.yaml|Multi|Mihomo/Lan.yaml'
+  'Microsoft.yaml|Multi|Mihomo/Microsoft.yaml'
+  'OpenAI.yaml|Multi|Mihomo/OpenAI.yaml'
+  'PayPal.yaml|Multi|Mihomo/PayPal.yaml'
+  'Telegram.yaml|Multi|Mihomo/Telegram.yaml'
+  'TikTok.yaml|Multi|Mihomo/TikTok.yaml'
+  'Twitter.yaml|Multi|Mihomo/Twitter.yaml'
+  'YouTube.yaml|Multi|Mihomo/YouTube.yaml'
+  # 以下来自独立上游，均直接提供 payload 格式，不做格式转换。
+  'ChinaDomain.yaml|MetaCubeX|geosite/cn.yaml'
+  'ChinaIp.yaml|MetaCubeX|geoip/cn.yaml'
+  'Meta.yaml|MetaCubeX|geosite/classical/meta.yaml'
+  'Muse.yaml|ClashAI|Muse.yaml'
+)
+
+# Loon -> rules/loon/（备份快照）
 LOON_RULES=(
-  'AppStore:AppStore' 'Apple:Apple' 'Google:Google' 'Microsoft:Microsoft'
-  'PayPal:PayPal' 'Telegram:Telegram' 'Twitter:Twitter' 'YouTube:YouTube'
+  'AppStore.lsr|Multi|Loon/AppStore.list'
+  'Apple.lsr|Multi|Loon/Apple.list'
+  'Google.lsr|Multi|Loon/Google.list'
+  'Microsoft.lsr|Multi|Loon/Microsoft.list'
+  'PayPal.lsr|Multi|Loon/PayPal.list'
+  'Telegram.lsr|Multi|Loon/Telegram.list'
+  'Twitter.lsr|Multi|Loon/Twitter.list'
+  'YouTube.lsr|Multi|Loon/YouTube.list'
+  'Meta.list|MetaRules|Loon/Meta.list'
 )
-# Clash 中不来自 MultiClientProxyCore 的规则：本地文件名|上游 URL。
-# 按约定上游均直接提供 payload 格式，不做格式转换。
-CLASH_EXTRA=(
-  'ChinaDomain|https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/cn.yaml'
-  'ChinaIp|https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/cn.yaml'
-  'Meta|https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/classical/meta.yaml'
-  'Muse|https://raw.githubusercontent.com/jinxinkai/clash-ai-rules/master/Muse.yaml'
-)
-META_QX_URL="$META_BASE/QuantumultX/Meta.list"
-META_LOON_URL="$META_BASE/Loon/Meta.list"
+
+source_base() {
+  local name="$1" item
+  if [[ $name == http://* || $name == https://* ]]; then
+    printf '%s\n' "$name"
+    return 0
+  fi
+  for item in "${SOURCES[@]}"; do
+    if [[ ${item%%|*} == "$name" ]]; then
+      printf '%s\n' "${item#*|}"
+      return 0
+    fi
+  done
+  echo "未声明的来源：${name}（请在 SOURCES 中登记）" >&2
+  return 1
+}
+
+resolve_url() {
+  local base
+  # path 本身是完整 URL 时直接使用，避免拼出畸形地址。
+  if [[ $2 == http://* || $2 == https://* ]]; then
+    printf '%s\n' "$2"
+    return 0
+  fi
+  base=$(source_base "$1") || return 1
+  printf '%s/%s\n' "${base%/}" "$2"
+}
 
 download_and_check() {
   local url="$1" file="$2" kind="$3"
@@ -68,49 +132,60 @@ download_and_check() {
   esac
 }
 
+# fetch_rules <校验类型> <显示名> <规则条目...>
+fetch_rules() {
+  local kind="$1" label="$2" item name origin path url
+  shift 2
+  echo "==> ${label}（$# 个）"
+  for item in "$@"; do
+    name=${item%%|*}; item=${item#*|}
+    origin=${item%%|*}; path=${item#*|}
+    if [[ $item != *'|'* || -z $path ]]; then
+      echo "条目格式应为 文件名|来源|上游路径，实际：$name|$item" >&2
+      return 1
+    fi
+    url=$(resolve_url "$origin" "$path")
+    download_and_check "$url" "$TMP/$kind-$name" "$kind"
+    echo "  下载 $name <- $origin/$path"
+  done
+}
+
+# install_rules <校验类型> <输出目录> <显示名> <规则条目...>
+install_rules() {
+  local kind="$1" out_dir="$2" label="$3" item name dest changed=0 kept=0
+  shift 3
+  mkdir -p "$out_dir"
+  for item in "$@"; do
+    name=${item%%|*}
+    dest="$out_dir/$name"
+    if cmp -s "$TMP/$kind-$name" "$dest"; then
+      kept=$((kept + 1))
+    else
+      install -m 0644 "$TMP/$kind-$name" "$dest"
+      echo "  更新 $dest"
+      changed=$((changed + 1))
+    fi
+  done
+  echo "  ${label}：更新 ${changed} 个，未变化 ${kept} 个"
+}
+
 echo '==> 下载并校验规则（全部通过后才替换本地文件）'
-for item in "${CLASH_RULES[@]}"; do
-  local_name=${item%%:*}; source_name=${item#*:}
-  download_and_check "$BASE/Mihomo/$source_name.yaml" "$TMP/clash-$local_name" clash
-  echo "  Clash  $local_name <- $source_name"
-done
-for item in "${QX_RULES[@]}"; do
-  local_name=${item%%:*}; source_name=${item#*:}
-  download_and_check "$BASE/QuantumultX/$source_name.list" "$TMP/qx-$local_name" qx
-  echo "  QX     $local_name <- $source_name"
-done
-for item in "${LOON_RULES[@]}"; do
-  local_name=${item%%:*}; source_name=${item#*:}
-  download_and_check "$BASE/Loon/$source_name.list" "$TMP/loon-$local_name" loon
-  echo "  Loon   $local_name"
-done
-for item in "${CLASH_EXTRA[@]}"; do
-  local_name=${item%%|*}; url=${item#*|}
-  download_and_check "$url" "$TMP/clash-$local_name" clash
-  echo "  Clash  $local_name <- $url"
-done
-download_and_check "$META_QX_URL" "$TMP/qx-Meta" qx
-echo '  QX     Meta <- lizimeng996/quantumult-x-meta-rules'
-download_and_check "$META_LOON_URL" "$TMP/loon-Meta" loon
-echo '  Loon   Meta <- lizimeng996/quantumult-x-meta-rules'
+# macOS 自带 bash 3.2 在 set -u 下展开空数组会报错，故用 ${ARR[@]+...} 形式。
+fetch_rules qx    'QuantumultX' ${QX_RULES[@]+"${QX_RULES[@]}"}
+fetch_rules clash 'Clash'       ${CLASH_RULES[@]+"${CLASH_RULES[@]}"}
+fetch_rules loon  'Loon'        ${LOON_RULES[@]+"${LOON_RULES[@]}"}
 
-for item in "${CLASH_RULES[@]}"; do
-  local_name=${item%%:*}
-  install -m 0644 "$TMP/clash-$local_name" "rules/clash/$local_name.yaml"
-done
-for item in "${CLASH_EXTRA[@]}"; do
-  local_name=${item%%|*}
-  install -m 0644 "$TMP/clash-$local_name" "rules/clash/$local_name.yaml"
-done
-for item in "${QX_RULES[@]}"; do
-  local_name=${item%%:*}
-  install -m 0644 "$TMP/qx-$local_name" "rules/quantumultx/$local_name.list"
-done
-for item in "${LOON_RULES[@]}"; do
-  local_name=${item%%:*}
-  install -m 0644 "$TMP/loon-$local_name" "rules/loon/$local_name.lsr"
-done
-install -m 0644 "$TMP/qx-Meta" rules/quantumultx/Meta.list
-install -m 0644 "$TMP/loon-Meta" rules/loon/Meta.list
+echo
+echo '==> 替换本地文件'
+install_rules qx    rules/quantumultx 'QuantumultX' ${QX_RULES[@]+"${QX_RULES[@]}"}
+install_rules clash rules/clash       'Clash'      ${CLASH_RULES[@]+"${CLASH_RULES[@]}"}
+install_rules loon  rules/loon         'Loon'       ${LOON_RULES[@]+"${LOON_RULES[@]}"}
 
-echo '完成。全部 Clash 规则（含 ChinaDomain/ChinaIp/Meta/Muse）已更新。'
+if git rev-parse --git-dir >/dev/null 2>&1; then
+  echo
+  echo '==> rule 目录变更'
+  git --no-pager diff --stat -- rules/ || true
+fi
+
+echo
+echo '完成。'

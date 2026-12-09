@@ -79,7 +79,9 @@ bash scripts/fetch-rules.sh
 ```
 
 - 更新 Clash、Quantumult X 以及 Loon 备份快照的全部规则，含上述 4 个独立上游文件和 QX/Loon 的 Meta 补充规则。
+- 抓取顺序为 QuantumultX → Clash → Loon。每个客户端可配置多个上游来源：`SOURCES` 登记来源名与基础 URL（目录前缀，不含文件名），各 `*_RULES` 数组按 `本地文件名|来源|上游相对路径` 引用；来源名也可直接写成完整的基础 URL，或把第三个字段直接写成完整文件 URL。新增规则或来源只需改这几处，下载与安装会自动跟随。
 - 所有下载都通过格式校验后才会替换本地文件；任一下载失败则整体中止、不替换。
+- 替换时用 `cmp` 对比，未变化的文件不会被重写；结束后会打印 `rules/` 的 `git diff --stat` 便于确认。
 - 手工维护、上游没有对应项的文件（`AI`、`ChinaMax`、`LAN_SPLITTER`、`REGION_SPLITTER`）保持不变。
 - 脚本不改写 `configs/` 中的配置或 URL。由于 Clash 与 QX 的配置已指向本仓库，更新快照并推送后，两端的远程规则会自动跟进；Loon 的远程规则不受影响。
 - 图标使用 `bash scripts/fetch-icons.sh` 单独更新。
