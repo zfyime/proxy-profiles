@@ -191,12 +191,6 @@ proxy-groups:
 
 rule-providers:
   # 远程规则集
-  Reject:
-    type: http
-    behavior: domain
-    url: https://cdn.jsdelivr.net/gh/Loyalsoldier/clash-rules@release/reject.txt
-    path: ./ruleset/Reject.yaml
-    interval: 86400
   ChinaDomain:
     type: http
     behavior: domain
@@ -293,12 +287,6 @@ rule-providers:
     url: https://cdn.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@meta/geo/geosite/classical/meta.yaml
     path: ./ruleset/Meta.yaml
     interval: 86400
-  Talkatone:
-    type: http
-    behavior: classical
-    url: https://cdn.jsdelivr.net/gh/syn0289/laobai@2da99558c1cb5e223309880d1a254842b1797ef0/guize/clash/talkatone.yaml
-    path: ./ruleset/Talkatone.yaml
-    interval: 86400
   Lan:
     # 局域网
     type: http
@@ -311,8 +299,6 @@ rules:
   # 分流规则引用
   # 1. 局域网直连
   - RULE-SET,Lan,DIRECT
-  # 2. 拒绝类
-  - RULE-SET,Reject,REJECT
   # 2. 明确服务分流
   - DOMAIN,ferris.cc,DIRECT
   - DOMAIN-SUFFIX,ferris.cc,新国手动
@@ -333,7 +319,6 @@ rules:
   - RULE-SET,Twitter,Twitter
   - RULE-SET,TikTok,新国手动
   - RULE-SET,Microsoft,DIRECT
-  - RULE-SET,Talkatone,美国手动
   # 3. 国内直连
   - RULE-SET,ChinaDomain,DIRECT
   - RULE-SET,ChinaIp,DIRECT,no-resolve

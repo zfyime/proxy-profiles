@@ -1,6 +1,9 @@
 #!/usr/bin/env bash
-# 只更新本仓库正在使用、且 MultiClientProxyCore 有对应格式的规则。
-# Meta 规则单独来自 lizimeng996/quantumult-x-meta-rules；其余自定义规则保持原样。
+# 更新本仓库使用的全部规则快照。
+#   - 多数规则来自 MultiClientProxyCore（按本地名:上游名 匹配）。
+#   - Meta（QX/Loon）来自 lizimeng996/quantumult-x-meta-rules。
+#   - CLASH_EXTRA 中的 Clash 规则来自各自独立上游，需显式给出 URL。
+# 所有文件先下载校验，全部通过后才替换；任一下载失败则整体中止。
 set -euo pipefail
 
 cd "$(cd "$(dirname "$0")/.." && pwd)"
@@ -28,6 +31,14 @@ QX_RULES=(
 LOON_RULES=(
   'AppStore:AppStore' 'Apple:Apple' 'Google:Google' 'Microsoft:Microsoft'
   'PayPal:PayPal' 'Telegram:Telegram' 'Twitter:Twitter' 'YouTube:YouTube'
+)
+# Clash 中不来自 MultiClientProxyCore 的规则：本地文件名|上游 URL。
+# 按约定上游均直接提供 payload 格式，不做格式转换。
+CLASH_EXTRA=(
+  'ChinaDomain|https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/cn.yaml'
+  'ChinaIp|https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/cn.yaml'
+  'Meta|https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/classical/meta.yaml'
+  'Muse|https://raw.githubusercontent.com/jinxinkai/clash-ai-rules/master/Muse.yaml'
 )
 META_QX_URL="$META_BASE/QuantumultX/Meta.list"
 META_LOON_URL="$META_BASE/Loon/Meta.list"
@@ -73,6 +84,11 @@ for item in "${LOON_RULES[@]}"; do
   download_and_check "$BASE/Loon/$source_name.list" "$TMP/loon-$local_name" loon
   echo "  Loon   $local_name"
 done
+for item in "${CLASH_EXTRA[@]}"; do
+  local_name=${item%%|*}; url=${item#*|}
+  download_and_check "$url" "$TMP/clash-$local_name" clash
+  echo "  Clash  $local_name <- $url"
+done
 download_and_check "$META_QX_URL" "$TMP/qx-Meta" qx
 echo '  QX     Meta <- lizimeng996/quantumult-x-meta-rules'
 download_and_check "$META_LOON_URL" "$TMP/loon-Meta" loon
@@ -80,6 +96,10 @@ echo '  Loon   Meta <- lizimeng996/quantumult-x-meta-rules'
 
 for item in "${CLASH_RULES[@]}"; do
   local_name=${item%%:*}
+  install -m 0644 "$TMP/clash-$local_name" "rules/clash/$local_name.yaml"
+done
+for item in "${CLASH_EXTRA[@]}"; do
+  local_name=${item%%|*}
   install -m 0644 "$TMP/clash-$local_name" "rules/clash/$local_name.yaml"
 done
 for item in "${QX_RULES[@]}"; do
@@ -93,4 +113,4 @@ done
 install -m 0644 "$TMP/qx-Meta" rules/quantumultx/Meta.list
 install -m 0644 "$TMP/loon-Meta" rules/loon/Meta.list
 
-echo '完成。Meta 使用 lizimeng996 补充源；其他自定义及上游未提供的规则文件未修改。'
+echo '完成。全部 Clash 规则（含 ChinaDomain/ChinaIp/Meta/Muse）已更新。'

@@ -17,9 +17,9 @@
 bash scripts/fetch-rules.sh
 ```
 
-规则主源为 [MultiClientProxyCore](https://github.com/Valiumlove/MultiClientProxyCore)，脚本只抓取本仓库正在使用、且上游提供对应格式的规则，不会下载整个上游仓库。
+规则主源为 [MultiClientProxyCore](https://github.com/Valiumlove/MultiClientProxyCore)，脚本只抓取本仓库正在使用、且上游提供对应格式的规则，不会下载整个上游仓库。Clash 的 `ChinaDomain`、`ChinaIp`、`Meta`、`Muse` 另有独立上游，详见 [`rules/README.md`](rules/README.md)。
 
-Quantumult X 与 Loon 的 Meta 规则另从 [lizimeng996/quantumult-x-meta-rules](https://github.com/lizimeng996/quantumult-x-meta-rules) 拉取，作为补充源；不会与主源的规则自动合并。Talkatone、ChinaMax、LAN/区域拆分及其他未纳入脚本的自定义规则保持不变。
+Quantumult X 与 Loon 的 Meta 规则另从 [lizimeng996/quantumult-x-meta-rules](https://github.com/lizimeng996/quantumult-x-meta-rules) 拉取，作为补充源；不会与主源的规则自动合并。ChinaMax、LAN/区域拆分及其他未纳入脚本的自定义规则保持不变。
 
 脚本会先下载并检查所有规则，全部通过后才写入本地文件；下载或校验失败时不会开始替换。规则更新不会改写 `configs/` 中的配置 URL。
 
