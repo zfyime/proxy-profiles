@@ -35,7 +35,7 @@ bypass-tun = 10.0.0.0/8,100.64.0.0/10,127.0.0.0/8,169.254.0.0/16,172.16.0.0/12,1
 韩国节点 = NameRegex, FilterKey = "^(?=.*((?i)🇰🇷|韩国|韓|首尔|(\b(KR|KOR|Korea|Seoul)(\d+)?\b)))(?!.*((?i)回国|校园|游戏|🎮|(\b(GAME)(\d+)?\b))).*$"
 新国节点 = NameRegex, FilterKey = "^(?=.*((?i)🇸🇬|新加坡|新国|狮|(\b(SG|SGP|Singapore)(\d+)?\b)))(?!.*((?i)回国|校园|游戏|🎮|(\b(GAME)(\d+)?\b))).*$"
 美国节点 = NameRegex, FilterKey = "^(?=.*((?i)🇺🇸|美国|波特兰|达拉斯|俄勒冈|凤凰城|费利蒙|硅谷|拉斯维加斯|洛杉矶|圣何塞|圣克拉拉|西雅图|芝加哥|(\b(US|USA|United States|America)(\d+)?\b)))(?!.*((?i)回国|校园|游戏|🎮|(\b(GAME)(\d+)?\b))).*$"
-其他节点 = NameRegex, FilterKey = "^(?!.*((?i)🇭🇰|🇹🇼|🇨🇳|🇯🇵|🇰🇷|🇸🇬|🇺🇸|香港|台湾|台北|日本|川日|东京|大阪|泉日|埼玉|韩国|首尔|新加坡|新国|狮|美国|波特兰|达拉斯|俄勒冈|凤凰城|费利蒙|硅谷|拉斯维加斯|洛杉矶|圣何塞|圣克拉拉|西雅图|芝加哥|(\b(HK|HKG|Hong|TW|TWN|Tai|Taiwan|JP|JPN|Japan|KR|KOR|Korea|Seoul|SG|SGP|Singapore|US|USA|America)(\d+)?\b))).+$"
+其他节点 = NameRegex, FilterKey = "^(?!.*((?i)🇭🇰|🇹🇼|🇨🇳|🇯🇵|🇰🇷|🇸🇬|🇺🇸|香港|台湾|日本|韩国|新加坡|新国|狮|美国|(\b(HK|HKG|Hong|TW|TWN|Tai|Taiwan|JP|JPN|Japan|KR|KOR|Korea|Seoul|SG|SGP|Singapore|US|USA|America)(\d+)?\b))).+$"
 
 [Proxy Group]
 # 手动策略组
