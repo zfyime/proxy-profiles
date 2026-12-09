@@ -1,0 +1,9 @@
+# NAME: AppStore
+# AUTHOR: MultiClientProxyCore
+# REPO: https://github.com/Valiumlove/MultiClientProxyCore
+# SITE: https://lanxu-space.pages.dev
+# UPDATED: 2026-11-12 19:44:14
+# DOMAIN: 2
+
+DOMAIN,apps.apple.com
+DOMAIN,itunes.apple.com
