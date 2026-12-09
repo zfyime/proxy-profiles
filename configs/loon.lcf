@@ -39,22 +39,22 @@ bypass-tun = 10.0.0.0/8,100.64.0.0/10,127.0.0.0/8,169.254.0.0/16,172.16.0.0/12,1
 
 [Proxy Group]
 # 手动策略组
-兜底策略 = select,全球手动,新国手动,美国手动,香港手动,日本手动,新国自动,香港自动,日本自动,美国自动,其他手动,DIRECT,img-url = https://raw.githubusercontent.com/Orz-3/mini/master/Color/Urltest.png
-全球手动 = select,所有节点,img-url = https://raw.githubusercontent.com/Orz-3/mini/master/Color/Global.png
-新国手动 = select,新国节点,img-url = https://raw.githubusercontent.com/Orz-3/mini/master/Color/SG.png
-美国手动 = select,美国节点,img-url = https://raw.githubusercontent.com/Orz-3/mini/master/Color/US.png
-香港手动 = select,香港节点,img-url = https://raw.githubusercontent.com/Orz-3/mini/master/Color/HK.png
-日本手动 = select,日本节点,img-url = https://raw.githubusercontent.com/Orz-3/mini/master/Color/JP.png
-#台湾手动 = select,台湾节点,img-url = https://raw.githubusercontent.com/Orz-3/mini/master/Color/TW.png
-#韩国手动 = select,韩国节点,img-url = https://raw.githubusercontent.com/Orz-3/mini/master/Color/KR.png
-其他手动 = select,其他节点,img-url = https://raw.githubusercontent.com/Orz-3/mini/master/Color/Static.png
+兜底策略 = select,全球手动,新国手动,美国手动,香港手动,日本手动,新国自动,香港自动,日本自动,美国自动,其他手动,DIRECT,img-url = https://raw.githubusercontent.com/zfyime/proxy-profiles/main/icons/orz3/Urltest.png
+全球手动 = select,所有节点,img-url = https://raw.githubusercontent.com/zfyime/proxy-profiles/main/icons/orz3/Global.png
+新国手动 = select,新国节点,img-url = https://raw.githubusercontent.com/zfyime/proxy-profiles/main/icons/orz3/SG.png
+美国手动 = select,美国节点,img-url = https://raw.githubusercontent.com/zfyime/proxy-profiles/main/icons/orz3/US.png
+香港手动 = select,香港节点,img-url = https://raw.githubusercontent.com/zfyime/proxy-profiles/main/icons/orz3/HK.png
+日本手动 = select,日本节点,img-url = https://raw.githubusercontent.com/zfyime/proxy-profiles/main/icons/orz3/JP.png
+#台湾手动 = select,台湾节点,img-url = https://raw.githubusercontent.com/zfyime/proxy-profiles/main/icons/orz3/TW.png
+#韩国手动 = select,韩国节点,img-url = https://raw.githubusercontent.com/zfyime/proxy-profiles/main/icons/orz3/KR.png
+其他手动 = select,其他节点,img-url = https://raw.githubusercontent.com/zfyime/proxy-profiles/main/icons/orz3/Static.png
 # 自动策略组
-新国自动 = url-test,新国节点,interval = 900,tolerance = 50,img-url = https://raw.githubusercontent.com/Orz-3/mini/master/Color/SG.png
-美国自动 = url-test,美国节点,interval = 900,tolerance = 50,img-url = https://raw.githubusercontent.com/Orz-3/mini/master/Color/US.png
-香港自动 = url-test,香港节点,interval = 900,tolerance = 50,img-url = https://raw.githubusercontent.com/Orz-3/mini/master/Color/HK.png
-日本自动 = url-test,日本节点,interval = 900,tolerance = 50,img-url = https://raw.githubusercontent.com/Orz-3/mini/master/Color/JP.png
-#台湾自动 = url-test,台湾节点,interval = 900,tolerance = 50,img-url = https://raw.githubusercontent.com/Orz-3/mini/master/Color/TW.png
-#韩国自动 = url-test,韩国节点,interval = 900,tolerance = 50,img-url = https://raw.githubusercontent.com/Orz-3/mini/master/Color/KR.png
+新国自动 = url-test,新国节点,interval = 900,tolerance = 50,img-url = https://raw.githubusercontent.com/zfyime/proxy-profiles/main/icons/orz3/SG.png
+美国自动 = url-test,美国节点,interval = 900,tolerance = 50,img-url = https://raw.githubusercontent.com/zfyime/proxy-profiles/main/icons/orz3/US.png
+香港自动 = url-test,香港节点,interval = 900,tolerance = 50,img-url = https://raw.githubusercontent.com/zfyime/proxy-profiles/main/icons/orz3/HK.png
+日本自动 = url-test,日本节点,interval = 900,tolerance = 50,img-url = https://raw.githubusercontent.com/zfyime/proxy-profiles/main/icons/orz3/JP.png
+#台湾自动 = url-test,台湾节点,interval = 900,tolerance = 50,img-url = https://raw.githubusercontent.com/zfyime/proxy-profiles/main/icons/orz3/TW.png
+#韩国自动 = url-test,韩国节点,interval = 900,tolerance = 50,img-url = https://raw.githubusercontent.com/zfyime/proxy-profiles/main/icons/orz3/KR.png
 
 [Rule]
 DOMAIN,msmp.abchina.com.cn,REJECT

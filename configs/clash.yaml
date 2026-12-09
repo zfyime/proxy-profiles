@@ -74,30 +74,30 @@ proxy-groups:
       - 日本手动
       - 美国手动
       - DIRECT
-    icon: https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Universal/Final.png
+    icon: https://raw.githubusercontent.com/zfyime/proxy-profiles/main/icons/semporia/Final.png
   - name: 新国手动
     type: select
     filter: 🇸🇬|新加坡|狮城|SG|Singapore
     include-all-providers: true
-    icon: https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Singapore.png
+    icon: https://raw.githubusercontent.com/zfyime/proxy-profiles/main/icons/semporia/Singapore.png
   - name: 美国手动
     type: select
     filter: 🇺🇸|美国|US|States|America
     include-all-providers: true
-    icon: https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/United_States.png
+    icon: https://raw.githubusercontent.com/zfyime/proxy-profiles/main/icons/semporia/UnitedStates.png
   - name: 香港手动
     type: select
     filter: 港|🇭🇰|香港|HK|Hong
     include-all-providers: true
-    icon: https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Hong_Kong.png
+    icon: https://raw.githubusercontent.com/zfyime/proxy-profiles/main/icons/semporia/HongKong.png
   - name: 日本手动
     type: select
     filter: 🇯🇵|日本|JP|Japan
     include-all-providers: true
-    icon: https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Japan.png
+    icon: https://raw.githubusercontent.com/zfyime/proxy-profiles/main/icons/semporia/Japan.png
   - name: 全球手动
     type: select
-    icon: https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Universal/Available.png
+    icon: https://raw.githubusercontent.com/zfyime/proxy-profiles/main/icons/semporia/Available.png
     include-all-providers: true
     filter: ^((?!套餐|到期|余额|剩余|流量|官网).)*$
   # 服务策略组
@@ -111,7 +111,7 @@ proxy-groups:
       - 美国自动
       - 全球手动
       - 兜底策略
-    icon: https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Google_Suite/Google.png
+    icon: https://raw.githubusercontent.com/zfyime/proxy-profiles/main/icons/semporia/Google.png
   - name: Meta
     type: select
     proxies:
@@ -120,7 +120,7 @@ proxy-groups:
       - 美国手动
       - 全球手动
       - 兜底策略
-    icon: https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Social_Media/Meta.png
+    icon: https://raw.githubusercontent.com/zfyime/proxy-profiles/main/icons/semporia/Meta.png
   - name: Twitter
     type: select
     proxies:
@@ -129,7 +129,7 @@ proxy-groups:
       - 全球手动
       - 香港手动
       - 兜底策略
-    icon: https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Social_Media/Twitter.png
+    icon: https://raw.githubusercontent.com/zfyime/proxy-profiles/main/icons/semporia/Twitter.png
   - name: PayPal
     type: select
     proxies:
@@ -138,7 +138,7 @@ proxy-groups:
       - 日本手动
       - 香港手动
       - 全球手动
-    icon: https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Social_Media/Paypal.png
+    icon: https://raw.githubusercontent.com/zfyime/proxy-profiles/main/icons/semporia/Paypal.png
   # 自动策略组
   - name: 新国自动
     type: url-test
@@ -147,7 +147,7 @@ proxy-groups:
     interval: 600
     tolerance: 50
     hidden: true
-    icon: https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Singapore.png
+    icon: https://raw.githubusercontent.com/zfyime/proxy-profiles/main/icons/semporia/Singapore.png
   - name: 香港自动
     type: url-test
     filter: 港|🇭🇰|香港|HK|Hong
@@ -155,7 +155,7 @@ proxy-groups:
     interval: 600
     tolerance: 50
     hidden: true
-    icon: https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Hong_Kong.png
+    icon: https://raw.githubusercontent.com/zfyime/proxy-profiles/main/icons/semporia/HongKong.png
   - name: 日本自动
     type: url-test
     filter: 🇯🇵|日本|JP|Japan
@@ -163,7 +163,7 @@ proxy-groups:
     interval: 600
     tolerance: 50
     hidden: true
-    icon: https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Japan.png
+    icon: https://raw.githubusercontent.com/zfyime/proxy-profiles/main/icons/semporia/Japan.png
   - name: 美国自动
     type: url-test
     filter: 🇺🇸|美国|US|States|America
@@ -171,7 +171,7 @@ proxy-groups:
     interval: 600
     tolerance: 50
     hidden: true
-    icon: https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/United_States.png
+    icon: https://raw.githubusercontent.com/zfyime/proxy-profiles/main/icons/semporia/UnitedStates.png
   - name: 韩国自动
     type: url-test
     filter: 韩|🇰🇷|韩国|KR|KOR|Korea
@@ -179,7 +179,7 @@ proxy-groups:
     interval: 600
     tolerance: 50
     hidden: true
-    icon: https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/South_Korea.png
+    icon: https://raw.githubusercontent.com/zfyime/proxy-profiles/main/icons/semporia/SouthKorea.png
   - name: 台湾自动
     type: url-test
     filter: 台|🇨🇳|台湾|TW|Tai
@@ -187,7 +187,7 @@ proxy-groups:
     interval: 600
     tolerance: 50
     hidden: true
-    icon: https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Taiwan.png
+    icon: https://raw.githubusercontent.com/zfyime/proxy-profiles/main/icons/semporia/Taiwan.png
 
 rule-providers:
   # 远程规则集
