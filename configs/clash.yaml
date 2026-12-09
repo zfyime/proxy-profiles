@@ -99,7 +99,7 @@ proxy-groups:
     type: select
     icon: https://raw.githubusercontent.com/zfyime/proxy-profiles/main/icons/semporia/Available.png
     include-all-providers: true
-    filter: ^((?!套餐|到期|余额|剩余|流量|官网).)*$
+    exclude-filter: 邀请|重置|套餐|余额|剩余|官网
   # 服务策略组
   - name: Google
     type: select
