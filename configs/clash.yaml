@@ -74,7 +74,7 @@ proxy-groups:
       - 日本手动
       - 美国手动
       - DIRECT
-    icon: https://raw.githubusercontent.com/zfyime/proxy-profiles/main/icons/semporia/Final.png
+    icon: https://raw.githubusercontent.com/zfyime/proxy-profiles/main/icons/semporia/Speedtest.png
   - name: 新国手动
     type: select
     filter: 🇸🇬|新加坡|狮城|SG|Singapore
@@ -97,7 +97,7 @@ proxy-groups:
     icon: https://raw.githubusercontent.com/zfyime/proxy-profiles/main/icons/semporia/Japan.png
   - name: 全球手动
     type: select
-    icon: https://raw.githubusercontent.com/zfyime/proxy-profiles/main/icons/semporia/Available.png
+    icon: https://raw.githubusercontent.com/zfyime/proxy-profiles/main/icons/semporia/Global.png
     include-all-providers: true
     exclude-filter: 邀请|重置|套餐|余额|剩余|官网
   # 服务策略组

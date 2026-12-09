@@ -47,7 +47,7 @@ bypass-tun = 10.0.0.0/8,100.64.0.0/10,127.0.0.0/8,169.254.0.0/16,172.16.0.0/12,1
 日本手动 = select,日本节点,img-url = https://raw.githubusercontent.com/zfyime/proxy-profiles/main/icons/semporia/Japan.png
 #台湾手动 = select,台湾节点,img-url = https://raw.githubusercontent.com/zfyime/proxy-profiles/main/icons/semporia/Taiwan.png
 #韩国手动 = select,韩国节点,img-url = https://raw.githubusercontent.com/zfyime/proxy-profiles/main/icons/semporia/SouthKorea.png
-其他手动 = select,其他节点,img-url = https://raw.githubusercontent.com/zfyime/proxy-profiles/main/icons/semporia/UnitedNations.png
+其他手动 = select,其他节点,img-url = https://raw.githubusercontent.com/zfyime/proxy-profiles/main/icons/semporia/Available.png
 # 自动策略组
 新国自动 = url-test,新国节点,interval = 900,tolerance = 50,img-url = https://raw.githubusercontent.com/zfyime/proxy-profiles/main/icons/semporia/Singapore.png
 美国自动 = url-test,美国节点,interval = 900,tolerance = 50,img-url = https://raw.githubusercontent.com/zfyime/proxy-profiles/main/icons/semporia/UnitedStates.png
