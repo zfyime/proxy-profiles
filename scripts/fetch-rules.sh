@@ -12,16 +12,16 @@ CURL=(curl -fsSL --connect-timeout 15 --max-time 60 --retry 2 --retry-delay 1 -A
 TMP=$(mktemp -d)
 trap 'rm -rf "$TMP"' EXIT
 
-# 本地文件名:上游规则名。Claude 在上游以 Anthropic 命名。
+# 本地文件名:上游规则名。
 CLASH_RULES=(
-  'Apple:Apple' 'Claude:Anthropic' 'Gemini:Gemini' 'GitHub:GitHub'
+  'Anthropic:Anthropic' 'Apple:Apple' 'Gemini:Gemini' 'GitHub:GitHub'
   'Google:Google' 'Lan:Lan' 'Microsoft:Microsoft' 'OpenAI:OpenAI'
   'PayPal:PayPal' 'Telegram:Telegram' 'TikTok:TikTok' 'Twitter:Twitter'
   'YouTube:YouTube'
 )
 QX_RULES=(
-  'AppStore:AppStore' 'Apple:Apple' 'China:China' 'ChinaIPs:ChinaIPs'
-  'Claude:Anthropic' 'Gemini:Gemini' 'GitHub:GitHub' 'Google:Google'
+  'Anthropic:Anthropic' 'AppStore:AppStore' 'Apple:Apple' 'China:China'
+  'ChinaIPs:ChinaIPs' 'Gemini:Gemini' 'GitHub:GitHub' 'Google:Google'
   'Microsoft:Microsoft' 'OpenAI:OpenAI' 'PayPal:PayPal' 'Telegram:Telegram'
   'Twitter:Twitter' 'WeChat:WeChat' 'YouTube:YouTube'
 )

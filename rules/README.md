@@ -1,7 +1,7 @@
 # 本地规则集
 
 主源为 [Valiumlove/MultiClientProxyCore](https://github.com/Valiumlove/MultiClientProxyCore)，
-仅拉取本仓库已有且上游提供的规则，不同步整个上游目录。Claude 在该源中以 Anthropic 命名。
+仅拉取本仓库已有且上游提供的规则，不同步整个上游目录。
 Quantumult X 与 Loon 的 Meta 规则作为补充，来自 [lizimeng996/quantumult-x-meta-rules](https://github.com/lizimeng996/quantumult-x-meta-rules)。
 
 ## 目录
@@ -17,7 +17,7 @@ Quantumult X 与 Loon 的 Meta 规则作为补充，来自 [lizimeng996/quantumu
 | 文件 | 对应策略组 |
 |---|---|
 | `Apple.yaml` | DIRECT |
-| `Claude.yaml` | 美国手动 |
+| `Anthropic.yaml` | 美国手动 |
 | `Gemini.yaml` | 美国手动 |
 | `GitHub.yaml` | 新国自动 |
 | `Google.yaml` | Google |
@@ -32,7 +32,7 @@ Quantumult X 与 Loon 的 Meta 规则作为补充，来自 [lizimeng996/quantumu
 
 ## QuantumultX 规则
 
-`AppStore` `Apple` `China` `ChinaIPs` `Claude` `Gemini` `GitHub` `Google`
+`Anthropic` `AppStore` `Apple` `China` `ChinaIPs` `Gemini` `GitHub` `Google`
 `Microsoft` `OpenAI` `PayPal` `Telegram` `Twitter` `WeChat` `YouTube`，
 另有 `Meta.list` 补充规则。所有规则文件平铺在各自客户端目录下，不使用 `extras/` 子目录。
 
