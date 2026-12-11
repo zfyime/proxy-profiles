@@ -2,15 +2,15 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-08 11:00:06
+# UPDATED: 2026-12-10 14:34:29
 # SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/GeQ1an/Rules/master/QuantumultX/Filter/Mainland.list https://raw.githubusercontent.com/Hackl0us/SS-Rule-Snippet/master/Rulesets/Surge/Basic/CN.list https://raw.githubusercontent.com/dler-io/Rules/main/Clash/Provider/Domestic.yaml https://raw.githubusercontent.com/sve1r/Rules-For-Quantumult-X/develop/Rules/Region/China.list https://ruleset.skk.moe/List/ip/china_ip.conf https://ruleset.skk.moe/List/ip/domestic.conf https://ruleset.skk.moe/List/non_ip/domestic.conf
 # LICENSE: MIT; 未声明许可证; AGPL-3.0 / CC BY-NC-SA 4.0（声明冲突）; AGPL-3.0
 # HOST: 21
-# HOST-SUFFIX: 6561
+# HOST-SUFFIX: 6560
 # HOST-WILDCARD: 2
 # HOST-KEYWORD: 10
 # USER-AGENT: 31
-# IP-CIDR: 3886
+# IP-CIDR: 3872
 # IP6-CIDR: 4
 
 HOST,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe,China
@@ -4566,6 +4566,7 @@ HOST-SUFFIX,qingsongchou.com,China
 HOST-SUFFIX,qingstor.com,China
 HOST-SUFFIX,qingting.fm,China
 HOST-SUFFIX,qingtingai.net,China
+HOST-SUFFIX,qingtingfm.com,China
 HOST-SUFFIX,qingtingtrip.com,China
 HOST-SUFFIX,qingzhouip.com,China
 HOST-SUFFIX,qiniu.com,China
@@ -4634,8 +4635,6 @@ HOST-SUFFIX,qwdjapp.com,China
 HOST-SUFFIX,qweather.com,China
 HOST-SUFFIX,qweather.net,China
 HOST-SUFFIX,qweatherapi.com,China
-HOST-SUFFIX,qwen.ai,China
-HOST-SUFFIX,qwenlm.ai,China
 HOST-SUFFIX,qy.net,China
 HOST-SUFFIX,qyer.com,China
 HOST-SUFFIX,qyerstatic.com,China
@@ -7023,7 +7022,6 @@ IP-CIDR,103.227.228.0/22,China
 IP-CIDR,103.227.76.0/22,China
 IP-CIDR,103.227.80.0/22,China
 IP-CIDR,103.228.136.0/22,China
-IP-CIDR,103.228.160.0/22,China
 IP-CIDR,103.228.204.0/23,China
 IP-CIDR,103.228.208.0/22,China
 IP-CIDR,103.228.228.0/23,China
@@ -7310,7 +7308,7 @@ IP-CIDR,103.77.28.0/22,China
 IP-CIDR,103.78.126.0/23,China
 IP-CIDR,103.78.228.0/22,China
 IP-CIDR,103.79.200.0/22,China
-IP-CIDR,103.79.228.0/23,China
+IP-CIDR,103.79.229.0/24,China
 IP-CIDR,103.79.24.0/22,China
 IP-CIDR,103.8.220.0/22,China
 IP-CIDR,103.8.33.0/24,China
@@ -8474,8 +8472,7 @@ IP-CIDR,125.208.32.0/22,China
 IP-CIDR,125.208.36.0/23,China
 IP-CIDR,125.208.40.0/24,China
 IP-CIDR,125.208.42.0/24,China
-IP-CIDR,125.208.45.0/24,China
-IP-CIDR,125.208.46.0/23,China
+IP-CIDR,125.208.46.0/24,China
 IP-CIDR,125.210.0.0/15,China
 IP-CIDR,125.213.32.0/20,China
 IP-CIDR,125.214.96.0/19,China
@@ -8532,7 +8529,6 @@ IP-CIDR,139.220.192.0/22,China
 IP-CIDR,139.220.240.0/22,China
 IP-CIDR,139.224.0.0/16,China
 IP-CIDR,139.226.0.0/15,China
-IP-CIDR,139.5.60.0/22,China
 IP-CIDR,139.9.0.0/18,China
 IP-CIDR,139.9.100.0/22,China
 IP-CIDR,139.9.104.0/21,China
@@ -8553,10 +8549,6 @@ IP-CIDR,14.144.0.0/12,China
 IP-CIDR,14.16.0.0/12,China
 IP-CIDR,14.204.0.0/15,China
 IP-CIDR,14.208.0.0/12,China
-IP-CIDR,14.226.104.0/21,China
-IP-CIDR,14.226.168.0/21,China
-IP-CIDR,14.227.192.0/20,China
-IP-CIDR,14.227.96.0/20,China
 IP-CIDR,14.255.16.0/24,China
 IP-CIDR,14.255.238.0/24,China
 IP-CIDR,14.255.254.0/24,China
@@ -8666,13 +8658,10 @@ IP-CIDR,157.119.252.0/22,China
 IP-CIDR,157.119.28.0/22,China
 IP-CIDR,157.122.0.0/16,China
 IP-CIDR,157.148.0.0/16,China
-IP-CIDR,157.15.104.0/23,China
 IP-CIDR,157.156.0.0/16,China
 IP-CIDR,157.18.0.0/16,China
-IP-CIDR,157.20.246.0/23,China
 IP-CIDR,157.255.0.0/16,China
 IP-CIDR,157.61.0.0/16,China
-IP-CIDR,157.66.164.0/23,China
 IP-CIDR,158.140.255.0/24,China
 IP-CIDR,158.26.192.0/24,China
 IP-CIDR,158.26.194.0/24,China
@@ -8681,9 +8670,6 @@ IP-CIDR,159.27.0.0/16,China
 IP-CIDR,159.75.0.0/16,China
 IP-CIDR,16.2.142.0/23,China
 IP-CIDR,160.187.128.0/23,China
-IP-CIDR,160.19.208.0/23,China
-IP-CIDR,160.19.210.0/24,China
-IP-CIDR,160.19.76.0/23,China
 IP-CIDR,160.191.0.0/24,China
 IP-CIDR,160.191.195.0/24,China
 IP-CIDR,160.20.18.0/23,China
@@ -9587,8 +9573,7 @@ IP-CIDR,218.240.128.0/19,China
 IP-CIDR,218.240.160.0/21,China
 IP-CIDR,218.240.168.0/24,China
 IP-CIDR,218.240.176.0/20,China
-IP-CIDR,218.241.113.0/24,China
-IP-CIDR,218.241.114.0/23,China
+IP-CIDR,218.241.112.0/22,China
 IP-CIDR,218.241.116.0/23,China
 IP-CIDR,218.241.118.0/24,China
 IP-CIDR,218.241.121.0/24,China
@@ -9716,6 +9701,7 @@ IP-CIDR,220.154.147.0/24,China
 IP-CIDR,220.154.16.0/22,China
 IP-CIDR,220.154.64.0/20,China
 IP-CIDR,220.154.80.0/22,China
+IP-CIDR,220.154.84.0/23,China
 IP-CIDR,220.160.0.0/12,China
 IP-CIDR,220.176.0.0/14,China
 IP-CIDR,220.180.0.0/16,China
@@ -10188,7 +10174,6 @@ IP-CIDR,43.254.8.0/22,China
 IP-CIDR,43.254.88.0/22,China
 IP-CIDR,43.255.184.0/22,China
 IP-CIDR,43.255.200.0/22,China
-IP-CIDR,43.255.212.0/22,China
 IP-CIDR,43.255.224.0/22,China
 IP-CIDR,43.255.68.0/22,China
 IP-CIDR,43.255.84.0/22,China
