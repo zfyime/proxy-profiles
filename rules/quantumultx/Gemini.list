@@ -2,15 +2,22 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-11-28 17:11:01
-# HOST: 16
-# HOST-SUFFIX: 34
+# UPDATED: 2026-12-12 14:54:55
+# SOURCES: https://github.com/v2fly/domain-list-community
+# LICENSE: MIT
+# HOST: 22
+# HOST-SUFFIX: 35
 
 HOST,ai.google.dev,Gemini
+HOST,aicode.clients.google.com,Gemini
+HOST,aicode.clients6.google.com,Gemini
+HOST,alkalicore-pa.clients.google.com,Gemini
 HOST,alkalicore-pa.clients6.google.com,Gemini
+HOST,alkalimakersuite-pa.clients.google.com,Gemini
 HOST,alkalimakersuite-pa.clients6.google.com,Gemini
 HOST,antigravity-pa.googleapis.com,Gemini
 HOST,antigravity.googleapis.com,Gemini
+HOST,antigravity.static.usercontent.goog,Gemini
 HOST,appsgenaiserver-pa.clients.google.com,Gemini
 HOST,appsgenaiserver-pa.clients6.google.com,Gemini
 HOST,appsgenaiserver-pa.googleapis.com,Gemini
@@ -21,6 +28,7 @@ HOST,geminiweb-pa.clients.google.com,Gemini
 HOST,geminiweb-pa.clients6.google.com,Gemini
 HOST,notebooklm-pa.googleapis.com,Gemini
 HOST,notebooklm.googleapis.com,Gemini
+HOST,webchannel-alkalimakersuite-pa.clients.google.com,Gemini
 HOST,webchannel-alkalimakersuite-pa.clients6.google.com,Gemini
 HOST-SUFFIX,ai.studio,Gemini
 HOST-SUFFIX,aicode.googleapis.com,Gemini
@@ -29,6 +37,7 @@ HOST-SUFFIX,aisandbox-pa.googleapis.com,Gemini
 HOST-SUFFIX,aistudio.google.com,Gemini
 HOST-SUFFIX,antigravity-unleash.goog,Gemini
 HOST-SUFFIX,antigravity.google,Gemini
+HOST-SUFFIX,antigravity.google.com,Gemini
 HOST-SUFFIX,bard.google.com,Gemini
 HOST-SUFFIX,deepmind.com,Gemini
 HOST-SUFFIX,deepmind.google,Gemini
