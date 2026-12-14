@@ -31,11 +31,28 @@ jobs:
         run: |
           # 先 add 再比较暂存区，这样新增文件也能被检测到。
           git add -A rules/
+
+          echo "## 规则更新摘要" >> "$GITHUB_STEP_SUMMARY"
+          echo >> "$GITHUB_STEP_SUMMARY"
+
           if git diff --cached --quiet; then
-            echo "规则无变化，跳过提交"
+            echo "✅ 本次运行未发现变化，未提交。" >> "$GITHUB_STEP_SUMMARY"
             exit 0
           fi
+
+          # 按文件列出新增/删除行数，渲染成 Markdown 表格。
+          echo "| 文件 | 新增 | 删除 |" >> "$GITHUB_STEP_SUMMARY"
+          echo "| --- | ---: | ---: |" >> "$GITHUB_STEP_SUMMARY"
+          git diff --cached --numstat -- rules/ \
+            | while IFS=$'\t' read -r add del file; do
+                printf '| `%s` | +%s | -%s |\n' "$file" "$add" "$del" >> "$GITHUB_STEP_SUMMARY"
+              done
+          echo >> "$GITHUB_STEP_SUMMARY"
+
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git commit -m "chore: 更新规则快照 [skip ci]"
           git push
+
+          sha=$(git rev-parse HEAD)
+          echo "已提交：[\`${sha:0:7}\`](https://github.com/${GITHUB_REPOSITORY}/commit/${sha})" >> "$GITHUB_STEP_SUMMARY"
