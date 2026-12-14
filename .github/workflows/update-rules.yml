@@ -1,0 +1,41 @@
+name: Update rules
+
+on:
+  schedule:
+    # 每天 UTC 00:23 运行（北京时间 08:23）。GitHub 的 cron 是 UTC，
+    # 错开整点可以避开 Actions 的调度高峰，实际触发时间可能延迟几分钟。
+    - cron: '23 0 * * *'
+  # 支持在 Actions 页面手动点一下立即运行。
+  workflow_dispatch:
+
+permissions:
+  # 允许 workflow 用自带的 GITHUB_TOKEN 把更新推回仓库。
+  contents: write
+
+# 同一时间只跑一个，避免两次运行同时写 rules/ 造成冲突。
+concurrency:
+  group: update-rules
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Fetch rules
+        run: bash scripts/fetch-rules.sh
+
+      - name: Commit and push if changed
+        run: |
+          # 先 add 再比较暂存区，这样新增文件也能被检测到。
+          git add -A rules/
+          if git diff --cached --quiet; then
+            echo "规则无变化，跳过提交"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore: 更新规则快照 [skip ci]"
+          git push
