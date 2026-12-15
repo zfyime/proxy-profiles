@@ -2,9 +2,9 @@ name: Update rules
 
 on:
   schedule:
-    # 每天 UTC 00:23 运行（北京时间 08:23）。GitHub 的 cron 是 UTC，
+    # 每天 UTC 04:15 运行（北京时间 12:15）。GitHub 的 cron 是 UTC，
     # 错开整点可以避开 Actions 的调度高峰，实际触发时间可能延迟几分钟。
-    - cron: '23 0 * * *'
+    - cron: '15 4 * * *'
   # 支持在 Actions 页面手动点一下立即运行。
   workflow_dispatch:
 
