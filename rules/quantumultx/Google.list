@@ -2,11 +2,11 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-02 12:06:25
+# UPDATED: 2026-12-14 14:23:09
 # SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Providers/Ruleset/Google.yaml https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Google.list https://raw.githubusercontent.com/LM-Firefly/Rules/master/Clash-RuleSet-Classical/PROXY/Google.yaml https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/Google.list https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/google.txt https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/ruleset/google.txt https://raw.githubusercontent.com/sve1r/Rules-For-Quantumult-X/develop/Rules/Services/Google.list
 # LICENSE: MIT; CC BY-SA 4.0; 未声明许可证; GPL-3.0
 # HOST: 1
-# HOST-SUFFIX: 825
+# HOST-SUFFIX: 826
 # HOST-KEYWORD: 6
 # IP-CIDR: 4
 # IP6-CIDR: 1
@@ -225,6 +225,7 @@ HOST-SUFFIX,foofle.com,Google
 HOST-SUFFIX,froogle.com,Google
 HOST-SUFFIX,fuchsia.dev,Google
 HOST-SUFFIX,g-tun.com,Google
+HOST-SUFFIX,g.ai,Google
 HOST-SUFFIX,g.cn,Google
 HOST-SUFFIX,g.dev,Google
 HOST-SUFFIX,g.page,Google
