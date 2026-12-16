@@ -2,11 +2,11 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-02 12:06:25
+# UPDATED: 2026-12-15 19:38:35
 # SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Providers/Ruleset/YouTube.yaml https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/YouTube.list https://raw.githubusercontent.com/GeQ1an/Rules/master/QuantumultX/Filter/Optional/YouTube.list https://raw.githubusercontent.com/LM-Firefly/Rules/master/Global-Services/YouTube.list
 # LICENSE: MIT; CC BY-SA 4.0; 未声明许可证
 # HOST: 1
-# HOST-SUFFIX: 179
+# HOST-SUFFIX: 180
 # HOST-WILDCARD: 3
 # HOST-KEYWORD: 1
 # USER-AGENT: 2
@@ -24,6 +24,7 @@ HOST-SUFFIX,wide-youtube.l.google.com,YouTube
 HOST-SUFFIX,withyoutube.com,YouTube
 HOST-SUFFIX,youtu.be,YouTube
 HOST-SUFFIX,youtube,YouTube
+HOST-SUFFIX,youtube-3rd-party.com,YouTube
 HOST-SUFFIX,youtube-nocookie.com,YouTube
 HOST-SUFFIX,youtube-ui.l.google.com,YouTube
 HOST-SUFFIX,youtube.ae,YouTube

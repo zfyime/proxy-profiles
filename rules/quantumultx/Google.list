@@ -2,11 +2,11 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-14 14:23:09
+# UPDATED: 2026-12-15 19:38:35
 # SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Providers/Ruleset/Google.yaml https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Google.list https://raw.githubusercontent.com/LM-Firefly/Rules/master/Clash-RuleSet-Classical/PROXY/Google.yaml https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/Google.list https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/google.txt https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/ruleset/google.txt https://raw.githubusercontent.com/sve1r/Rules-For-Quantumult-X/develop/Rules/Services/Google.list
 # LICENSE: MIT; CC BY-SA 4.0; 未声明许可证; GPL-3.0
 # HOST: 1
-# HOST-SUFFIX: 826
+# HOST-SUFFIX: 833
 # HOST-KEYWORD: 6
 # IP-CIDR: 4
 # IP6-CIDR: 1
@@ -142,6 +142,7 @@ HOST-SUFFIX,bumptop.com,Google
 HOST-SUFFIX,bumptop.net,Google
 HOST-SUFFIX,bumptop.org,Google
 HOST-SUFFIX,bumptunes.com,Google
+HOST-SUFFIX,calicolabs.com,Google
 HOST-SUFFIX,campuslondon.com,Google
 HOST-SUFFIX,capitalg.com,Google
 HOST-SUFFIX,certificate-transparency.dev,Google
@@ -204,6 +205,7 @@ HOST-SUFFIX,docs.new,Google
 HOST-SUFFIX,doubleclick-cn.net,Google
 HOST-SUFFIX,doubleclick.cn,Google
 HOST-SUFFIX,doubleclick.com,Google
+HOST-SUFFIX,doubleclick.ne.jp,Google
 HOST-SUFFIX,doubleclick.net,Google
 HOST-SUFFIX,ec,Google
 HOST-SUFFIX,eg,Google
@@ -243,6 +245,7 @@ HOST-SUFFIX,get.rsvp,Google
 HOST-SUFFIX,getbumptop.com,Google
 HOST-SUFFIX,getmdl.io,Google
 HOST-SUFFIX,getoutline.org,Google
+HOST-SUFFIX,gfiber.com,Google
 HOST-SUFFIX,ggoogle.com,Google
 HOST-SUFFIX,ggpht.cn,Google
 HOST-SUFFIX,ggpht.com,Google
@@ -541,6 +544,7 @@ HOST-SUFFIX,iamremarkable.org,Google
 HOST-SUFFIX,idx.dev,Google
 HOST-SUFFIX,igoogle.com,Google
 HOST-SUFFIX,impermium.com,Google
+HOST-SUFFIX,isomorphiclabs.com,Google
 HOST-SUFFIX,itasoftware.com,Google
 HOST-SUFFIX,j2objc.org,Google
 HOST-SUFFIX,jibemobile.com,Google
@@ -684,12 +688,14 @@ HOST-SUFFIX,web.app,Google
 HOST-SUFFIX,web.dev,Google
 HOST-SUFFIX,webappfieldguide.com,Google
 HOST-SUFFIX,webmproject.org,Google
+HOST-SUFFIX,webpass.net,Google
 HOST-SUFFIX,webpkgcache.com,Google
 HOST-SUFFIX,webrtc.org,Google
 HOST-SUFFIX,weltweitwachsen.de,Google
 HOST-SUFFIX,whatbrowser.org,Google
 HOST-SUFFIX,whats.new,Google
 HOST-SUFFIX,widevine.com,Google
+HOST-SUFFIX,wing.com,Google
 HOST-SUFFIX,withgoogle.com,Google
 HOST-SUFFIX,withyoutube.com,Google
 HOST-SUFFIX,womenwill.com,Google
@@ -711,6 +717,7 @@ HOST-SUFFIX,xn--p8j9a0d9c9a.xn--q9jyb4c,Google
 HOST-SUFFIX,xn--qcka1pmc,Google
 HOST-SUFFIX,youtu.be,Google
 HOST-SUFFIX,youtube,Google
+HOST-SUFFIX,youtube-3rd-party.com,Google
 HOST-SUFFIX,youtube-nocookie.com,Google
 HOST-SUFFIX,youtube.ae,Google
 HOST-SUFFIX,youtube.al,Google
