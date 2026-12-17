@@ -2,15 +2,15 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-16 11:47:45
+# UPDATED: 2026-12-17 06:02:00
 # SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/GeQ1an/Rules/master/QuantumultX/Filter/Mainland.list https://raw.githubusercontent.com/Hackl0us/SS-Rule-Snippet/master/Rulesets/Surge/Basic/CN.list https://raw.githubusercontent.com/dler-io/Rules/main/Clash/Provider/Domestic.yaml https://raw.githubusercontent.com/sve1r/Rules-For-Quantumult-X/develop/Rules/Region/China.list https://ruleset.skk.moe/List/ip/china_ip.conf https://ruleset.skk.moe/List/ip/domestic.conf https://ruleset.skk.moe/List/non_ip/domestic.conf
 # LICENSE: MIT; 未声明许可证; AGPL-3.0 / CC BY-NC-SA 4.0（声明冲突）; AGPL-3.0
 # HOST: 21
-# HOST-SUFFIX: 6559
+# HOST-SUFFIX: 6562
 # HOST-WILDCARD: 2
 # HOST-KEYWORD: 10
 # USER-AGENT: 31
-# IP-CIDR: 3872
+# IP-CIDR: 3863
 # IP6-CIDR: 4
 
 HOST,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe,China
@@ -710,6 +710,7 @@ HOST-SUFFIX,appjiagu.com,China
 HOST-SUFFIX,applogcdn.com,China
 HOST-SUFFIX,applysquare.com,China
 HOST-SUFFIX,applysquare.net,China
+HOST-SUFFIX,appmiaoda.com,China
 HOST-SUFFIX,appracle.com,China
 HOST-SUFFIX,appshike.com,China
 HOST-SUFFIX,appsimg.com,China
@@ -4032,6 +4033,7 @@ HOST-SUFFIX,mnc007.mcc460.pub.3gppnetwork.org,China
 HOST-SUFFIX,mnc011.mcc460.pub.3gppnetwork.org,China
 HOST-SUFFIX,mnc015.mcc460.pub.3gppnetwork.org,China
 HOST-SUFFIX,mndqlib.net,China
+HOST-SUFFIX,moark.com,China
 HOST-SUFFIX,mob.com,China
 HOST-SUFFIX,mobike.com,China
 HOST-SUFFIX,mobmore.com,China
@@ -5058,6 +5060,7 @@ HOST-SUFFIX,t1tms.com,China
 HOST-SUFFIX,t1y5.com,China
 HOST-SUFFIX,t8tms.com,China
 HOST-SUFFIX,t9tms.com,China
+HOST-SUFFIX,tabbit.com,China
 HOST-SUFFIX,tacool.com,China
 HOST-SUFFIX,tadu.com,China
 HOST-SUFFIX,taichuan.com,China
@@ -6922,7 +6925,6 @@ IP-CIDR,103.196.64.0/24,China
 IP-CIDR,103.196.88.0/21,China
 IP-CIDR,103.197.228.0/22,China
 IP-CIDR,103.198.124.0/22,China
-IP-CIDR,103.198.60.0/22,China
 IP-CIDR,103.2.108.0/22,China
 IP-CIDR,103.2.208.0/22,China
 IP-CIDR,103.20.112.0/22,China
@@ -9383,7 +9385,7 @@ IP-CIDR,211.102.248.0/24,China
 IP-CIDR,211.102.80.0/20,China
 IP-CIDR,211.103.0.0/16,China
 IP-CIDR,211.136.0.0/13,China
-IP-CIDR,211.144.10.0/24,China
+IP-CIDR,211.144.0.0/19,China
 IP-CIDR,211.144.100.0/22,China
 IP-CIDR,211.144.104.0/22,China
 IP-CIDR,211.144.108.0/23,China
@@ -9391,17 +9393,9 @@ IP-CIDR,211.144.110.0/24,China
 IP-CIDR,211.144.112.0/24,China
 IP-CIDR,211.144.114.0/23,China
 IP-CIDR,211.144.118.0/23,China
-IP-CIDR,211.144.12.0/22,China
 IP-CIDR,211.144.120.0/21,China
-IP-CIDR,211.144.16.0/22,China
 IP-CIDR,211.144.192.0/18,China
-IP-CIDR,211.144.20.0/24,China
-IP-CIDR,211.144.22.0/24,China
-IP-CIDR,211.144.24.0/24,China
-IP-CIDR,211.144.27.0/24,China
-IP-CIDR,211.144.28.0/23,China
 IP-CIDR,211.144.64.0/19,China
-IP-CIDR,211.144.9.0/24,China
 IP-CIDR,211.144.96.0/23,China
 IP-CIDR,211.145.0.0/18,China
 IP-CIDR,211.145.64.0/20,China
