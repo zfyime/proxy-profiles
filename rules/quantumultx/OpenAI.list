@@ -2,28 +2,37 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-17 06:02:01
+# UPDATED: 2026-12-21 05:50:29
 # SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/VPSDance/ai-proxy-rules/refs/heads/main/rules/surge/openai.list https://raw.githubusercontent.com/jinxinkai/clash-ai-rules/refs/heads/master/OpenAI.yaml
 # LICENSE: MIT; 未声明许可证
-# HOST: 8
-# HOST-SUFFIX: 34
+# HOST: 19
+# HOST-SUFFIX: 26
 # HOST-KEYWORD: 4
 # IP-CIDR: 3
 # IP6-CIDR: 1
 # IP-ASN: 1
 
 HOST,browser-intake-datadoghq.com,OpenAI
+HOST,cdn.workos.com,OpenAI
+HOST,challenges.cloudflare.com,OpenAI
+HOST,forwarder.workos.com,OpenAI
+HOST,frontend-apps-multi-region.workos.com,OpenAI
+HOST,images.workoscdn.com,OpenAI
+HOST,js.stripe.com,OpenAI
+HOST,o207216.ingest.sentry.io,OpenAI
+HOST,o207216.ingest.us.sentry.io,OpenAI
+HOST,o33249.ingest.sentry.io,OpenAI
+HOST,o33249.ingest.us.sentry.io,OpenAI
 HOST,openai-api.arkoselabs.com,OpenAI
 HOST,openai.qualtrics.com,OpenAI
 HOST,openaiassets.blob.core.windows.net,OpenAI
 HOST,openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net,OpenAI
 HOST,openaicomproductionae4b.blob.core.windows.net,OpenAI
 HOST,production-openaicom-storage.azureedge.net,OpenAI
-HOST,static.cloudflareinsights.com,OpenAI
+HOST,setup.workos.com,OpenAI
+HOST,workos.imgix.net,OpenAI
 HOST-SUFFIX,ai.com,OpenAI
-HOST-SUFFIX,algolia.net,OpenAI
 HOST-SUFFIX,api.statsig.com,OpenAI
-HOST-SUFFIX,auth0.com,OpenAI
 HOST-SUFFIX,chat.com,OpenAI
 HOST-SUFFIX,chatgpt.com,OpenAI
 HOST-SUFFIX,chatgpt.livekit.cloud,OpenAI
@@ -32,14 +41,11 @@ HOST-SUFFIX,client-api.arkoselabs.com,OpenAI
 HOST-SUFFIX,crixet.com,OpenAI
 HOST-SUFFIX,featuregates.org,OpenAI
 HOST-SUFFIX,host.livekit.cloud,OpenAI
-HOST-SUFFIX,identrust.com,OpenAI
 HOST-SUFFIX,intercom.io,OpenAI
 HOST-SUFFIX,intercomcdn.com,OpenAI
-HOST-SUFFIX,launchdarkly.com,OpenAI
 HOST-SUFFIX,oaistatic.com,OpenAI
 HOST-SUFFIX,oaistatsig.com,OpenAI
 HOST-SUFFIX,oaiusercontent.com,OpenAI
-HOST-SUFFIX,observeit.net,OpenAI
 HOST-SUFFIX,openai.com,OpenAI
 HOST-SUFFIX,openai.com.cdn.cloudflare.net,OpenAI
 HOST-SUFFIX,openai.org,OpenAI
@@ -48,11 +54,8 @@ HOST-SUFFIX,openaicom.imgix.net,OpenAI
 HOST-SUFFIX,openaifoundation.org,OpenAI
 HOST-SUFFIX,openaimerge.com,OpenAI
 HOST-SUFFIX,searchgpt.com,OpenAI
-HOST-SUFFIX,segment.io,OpenAI
-HOST-SUFFIX,sentry.io,OpenAI
 HOST-SUFFIX,sora.com,OpenAI
 HOST-SUFFIX,statsigapi.net,OpenAI
-HOST-SUFFIX,stripe.com,OpenAI
 HOST-SUFFIX,turn.livekit.cloud,OpenAI
 HOST-KEYWORD,chatgpt,OpenAI
 HOST-KEYWORD,chatgpt-async-webps-prod,OpenAI
