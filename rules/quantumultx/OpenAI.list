@@ -2,19 +2,21 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-22 06:49:32
+# UPDATED: 2026-12-26 06:07:00
 # SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/VPSDance/ai-proxy-rules/refs/heads/main/rules/surge/openai.list https://raw.githubusercontent.com/jinxinkai/clash-ai-rules/refs/heads/master/OpenAI.yaml
 # LICENSE: MIT; 未声明许可证
-# HOST: 20
-# HOST-SUFFIX: 26
+# HOST: 22
+# HOST-SUFFIX: 23
 # HOST-KEYWORD: 4
 # IP-CIDR: 3
 # IP6-CIDR: 1
 # IP-ASN: 1
 
+HOST,api.statsig.com,OpenAI
 HOST,browser-intake-datadoghq.com,OpenAI
 HOST,cdn.workos.com,OpenAI
 HOST,challenges.cloudflare.com,OpenAI
+HOST,client-api.arkoselabs.com,OpenAI
 HOST,forwarder.workos.com,OpenAI
 HOST,frontend-apps-multi-region.workos.com,OpenAI
 HOST,images.workoscdn.com,OpenAI
@@ -33,14 +35,11 @@ HOST,rum.browser-intake-datadoghq.com,OpenAI
 HOST,setup.workos.com,OpenAI
 HOST,workos.imgix.net,OpenAI
 HOST-SUFFIX,ai.com,OpenAI
-HOST-SUFFIX,api.statsig.com,OpenAI
 HOST-SUFFIX,chat.com,OpenAI
 HOST-SUFFIX,chatgpt.com,OpenAI
 HOST-SUFFIX,chatgpt.livekit.cloud,OpenAI
 HOST-SUFFIX,chatgpt.site,OpenAI
-HOST-SUFFIX,client-api.arkoselabs.com,OpenAI
 HOST-SUFFIX,crixet.com,OpenAI
-HOST-SUFFIX,featuregates.org,OpenAI
 HOST-SUFFIX,host.livekit.cloud,OpenAI
 HOST-SUFFIX,intercom.io,OpenAI
 HOST-SUFFIX,intercomcdn.com,OpenAI
