@@ -2,11 +2,11 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-27 05:55:51
+# UPDATED: 2026-12-28 06:51:27
 # SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/GeQ1an/Rules/master/QuantumultX/Filter/Mainland.list https://raw.githubusercontent.com/Hackl0us/SS-Rule-Snippet/master/Rulesets/Surge/Basic/CN.list https://raw.githubusercontent.com/dler-io/Rules/main/Clash/Provider/Domestic.yaml https://raw.githubusercontent.com/sve1r/Rules-For-Quantumult-X/develop/Rules/Region/China.list https://ruleset.skk.moe/List/ip/china_ip.conf https://ruleset.skk.moe/List/ip/domestic.conf https://ruleset.skk.moe/List/non_ip/domestic.conf
 # LICENSE: MIT; 未声明许可证; AGPL-3.0 / CC BY-NC-SA 4.0（声明冲突）; AGPL-3.0
 # HOST: 20
-# HOST-SUFFIX: 6570
+# HOST-SUFFIX: 6595
 # HOST-WILDCARD: 2
 # HOST-KEYWORD: 10
 # USER-AGENT: 31
@@ -75,8 +75,10 @@ HOST-SUFFIX,123294.com,China
 HOST-SUFFIX,123624.com,China
 HOST-SUFFIX,123641.com,China
 HOST-SUFFIX,12365auto.com,China
+HOST-SUFFIX,123684.com,China
 HOST-SUFFIX,123842.com,China
 HOST-SUFFIX,123860.com,China
+HOST-SUFFIX,123865.com,China
 HOST-SUFFIX,123912.com,China
 HOST-SUFFIX,123952.com,China
 HOST-SUFFIX,123957.com,China
@@ -480,6 +482,7 @@ HOST-SUFFIX,acwifi.net,China
 HOST-SUFFIX,acwing.com,China
 HOST-SUFFIX,adacpp.com,China
 HOST-SUFFIX,adbkwai.com,China
+HOST-SUFFIX,adcdownload.apple.com,China
 HOST-SUFFIX,adhuanxiao.com,China
 HOST-SUFFIX,adkwai.com,China
 HOST-SUFFIX,admin5.com,China
@@ -685,6 +688,7 @@ HOST-SUFFIX,anycubic.com,China
 HOST-SUFFIX,anytocopy.com,China
 HOST-SUFFIX,anywlan.com,China
 HOST-SUFFIX,aocde.com,China
+HOST-SUFFIX,aod.itunes.apple.com,China
 HOST-SUFFIX,aoshu.com,China
 HOST-SUFFIX,aotrip.net,China
 HOST-SUFFIX,aoyou.com,China
@@ -707,6 +711,8 @@ HOST-SUFFIX,appchina.com,China
 HOST-SUFFIX,appeeres.com,China
 HOST-SUFFIX,appinn.com,China
 HOST-SUFFIX,appjiagu.com,China
+HOST-SUFFIX,appldnld.apple.com,China
+HOST-SUFFIX,appldnld.g.aaplimg.com,China
 HOST-SUFFIX,applogcdn.com,China
 HOST-SUFFIX,applysquare.com,China
 HOST-SUFFIX,applysquare.net,China
@@ -1278,6 +1284,9 @@ HOST-SUFFIX,cdntips.com,China
 HOST-SUFFIX,cdntips.net,China
 HOST-SUFFIX,cdrcb.com,China
 HOST-SUFFIX,cdrcbank.com,China
+HOST-SUFFIX,cds-cdn.v.aaplimg.com,China
+HOST-SUFFIX,cds.apple.com,China
+HOST-SUFFIX,cdsassets.apple.com,China
 HOST-SUFFIX,cdut.top,China
 HOST-SUFFIX,ceair.com,China
 HOST-SUFFIX,cebbank.com,China
@@ -1830,6 +1839,7 @@ HOST-SUFFIX,delicloud.com,China
 HOST-SUFFIX,dengguobi.com,China
 HOST-SUFFIX,deppon.com,China
 HOST-SUFFIX,develenv.com,China
+HOST-SUFFIX,devstreaming-cdn.apple.com,China
 HOST-SUFFIX,devui.design,China
 HOST-SUFFIX,dewu-inc.com,China
 HOST-SUFFIX,dewu-inner.com,China
@@ -1986,6 +1996,8 @@ HOST-SUFFIX,douyu.tv,China
 HOST-SUFFIX,douyuscdn.com,China
 HOST-SUFFIX,douyutv.com,China
 HOST-SUFFIX,downcc.com,China
+HOST-SUFFIX,download.developer.apple.com,China
+HOST-SUFFIX,download.windowsupdate.com,China
 HOST-SUFFIX,downxia.com,China
 HOST-SUFFIX,downyi.com,China
 HOST-SUFFIX,dpfile.com,China
@@ -3041,6 +3053,8 @@ HOST-SUFFIX,instreet.com,China
 HOST-SUFFIX,intsig.com,China
 HOST-SUFFIX,intsig.net,China
 HOST-SUFFIX,ioppo.net,China
+HOST-SUFFIX,iosapps.itunes.apple.com,China
+HOST-SUFFIX,iosapps.itunes.g.aaplimg.com,China
 HOST-SUFFIX,iot-tencent.com,China
 HOST-SUFFIX,iotronic.tech,China
 HOST-SUFFIX,ip138.com,China
@@ -3949,6 +3963,7 @@ HOST-SUFFIX,meizu.com,China
 HOST-SUFFIX,meloong.com,China
 HOST-SUFFIX,mengtuoshi.wang,China
 HOST-SUFFIX,merach.com,China
+HOST-SUFFIX,mesu.apple.com,China
 HOST-SUFFIX,meta.law,China
 HOST-SUFFIX,metalrevolution.com,China
 HOST-SUFFIX,metatrader4.com,China
@@ -4112,6 +4127,7 @@ HOST-SUFFIX,muwai.com,China
 HOST-SUFFIX,muyewx.com,China
 HOST-SUFFIX,muzhiwan.com,China
 HOST-SUFFIX,mvad.com,China
+HOST-SUFFIX,mvod.itunes.apple.com,China
 HOST-SUFFIX,mwcdns.com,China
 HOST-SUFFIX,mwcloudcdn.com,China
 HOST-SUFFIX,mxbc.com,China
@@ -4328,8 +4344,11 @@ HOST-SUFFIX,originalimg.com,China
 HOST-SUFFIX,originalstatic.com,China
 HOST-SUFFIX,originalvod.com,China
 HOST-SUFFIX,osbdf.com,China
+HOST-SUFFIX,oscdn.apple.com,China
 HOST-SUFFIX,oschina.net,China
 HOST-SUFFIX,oshwhub.com,China
+HOST-SUFFIX,osxapps.itunes.apple.com,China
+HOST-SUFFIX,osxapps.itunes.g.aaplimg.com,China
 HOST-SUFFIX,ottcn.com,China
 HOST-SUFFIX,oupeng.com,China
 HOST-SUFFIX,ourbits.club,China
@@ -5009,6 +5028,7 @@ HOST-SUFFIX,sto-express.com,China
 HOST-SUFFIX,stockstar.com,China
 HOST-SUFFIX,stointl.com,China
 HOST-SUFFIX,stosolution.com,China
+HOST-SUFFIX,streamingaudio.itunes.apple.com,China
 HOST-SUFFIX,stzy.com,China
 HOST-SUFFIX,suanya.com,China
 HOST-SUFFIX,sui.com,China
@@ -5035,6 +5055,9 @@ HOST-SUFFIX,sursung.com,China
 HOST-SUFFIX,suu-fun.com,China
 HOST-SUFFIX,suufun.com,China
 HOST-SUFFIX,suzuki-china.com,China
+HOST-SUFFIX,swcdn.apple.com,China
+HOST-SUFFIX,swcdn.g.aaplimg.com,China
+HOST-SUFFIX,swdist.apple.com,China
 HOST-SUFFIX,swhysc.com,China
 HOST-SUFFIX,swsmu.com,China
 HOST-SUFFIX,sxcxldjy.com,China
@@ -5534,6 +5557,8 @@ HOST-SUFFIX,uonline-sh.net,China
 HOST-SUFFIX,upai.com,China
 HOST-SUFFIX,upaiyun.com,China
 HOST-SUFFIX,upcdn.net,China
+HOST-SUFFIX,updates-http.cdn-apple.com,China
+HOST-SUFFIX,updates.cdn-apple.com,China
 HOST-SUFFIX,upe.net,China
 HOST-SUFFIX,upfos.com,China
 HOST-SUFFIX,upsort.com,China

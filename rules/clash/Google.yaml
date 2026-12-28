@@ -2,12 +2,12 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-25 06:19:19
+# UPDATED: 2026-12-28 06:51:27
 # SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Providers/Ruleset/Google.yaml https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Google.list https://raw.githubusercontent.com/LM-Firefly/Rules/master/Clash-RuleSet-Classical/PROXY/Google.yaml https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/Google.list https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/google.txt https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/ruleset/google.txt https://raw.githubusercontent.com/sve1r/Rules-For-Quantumult-X/develop/Rules/Services/Google.list
 # LICENSE: MIT; CC BY-SA 4.0; 未声明许可证; GPL-3.0
 # BEHAVIOR: classical
 # DOMAIN: 1
-# DOMAIN-SUFFIX: 852
+# DOMAIN-SUFFIX: 864
 # DOMAIN-KEYWORD: 7
 # DOMAIN-REGEX: 2
 # IP-CIDR: 4
@@ -762,11 +762,15 @@ payload:
 - 'DOMAIN-SUFFIX,youtube.co.id'
 - 'DOMAIN-SUFFIX,youtube.co.il'
 - 'DOMAIN-SUFFIX,youtube.co.in'
+- 'DOMAIN-SUFFIX,youtube.co.it'
 - 'DOMAIN-SUFFIX,youtube.co.jp'
 - 'DOMAIN-SUFFIX,youtube.co.ke'
 - 'DOMAIN-SUFFIX,youtube.co.kr'
 - 'DOMAIN-SUFFIX,youtube.co.ma'
+- 'DOMAIN-SUFFIX,youtube.co.me'
+- 'DOMAIN-SUFFIX,youtube.co.nl'
 - 'DOMAIN-SUFFIX,youtube.co.nz'
+- 'DOMAIN-SUFFIX,youtube.co.rs'
 - 'DOMAIN-SUFFIX,youtube.co.th'
 - 'DOMAIN-SUFFIX,youtube.co.tz'
 - 'DOMAIN-SUFFIX,youtube.co.ug'
@@ -779,6 +783,7 @@ payload:
 - 'DOMAIN-SUFFIX,youtube.com.bd'
 - 'DOMAIN-SUFFIX,youtube.com.bh'
 - 'DOMAIN-SUFFIX,youtube.com.by'
+- 'DOMAIN-SUFFIX,youtube.com.cy'
 - 'DOMAIN-SUFFIX,youtube.com.ee'
 - 'DOMAIN-SUFFIX,youtube.com.es'
 - 'DOMAIN-SUFFIX,youtube.com.gh'
@@ -787,6 +792,7 @@ payload:
 - 'DOMAIN-SUFFIX,youtube.com.hr'
 - 'DOMAIN-SUFFIX,youtube.com.jm'
 - 'DOMAIN-SUFFIX,youtube.com.jo'
+- 'DOMAIN-SUFFIX,youtube.com.kh'
 - 'DOMAIN-SUFFIX,youtube.com.kw'
 - 'DOMAIN-SUFFIX,youtube.com.lb'
 - 'DOMAIN-SUFFIX,youtube.com.lv'
@@ -810,8 +816,10 @@ payload:
 - 'DOMAIN-SUFFIX,youtube.fr'
 - 'DOMAIN-SUFFIX,youtube.ge'
 - 'DOMAIN-SUFFIX,youtube.gr'
+- 'DOMAIN-SUFFIX,youtube.hn'
 - 'DOMAIN-SUFFIX,youtube.hr'
 - 'DOMAIN-SUFFIX,youtube.hu'
+- 'DOMAIN-SUFFIX,youtube.id'
 - 'DOMAIN-SUFFIX,youtube.ie'
 - 'DOMAIN-SUFFIX,youtube.in'
 - 'DOMAIN-SUFFIX,youtube.iq'
@@ -822,6 +830,7 @@ payload:
 - 'DOMAIN-SUFFIX,youtube.kr'
 - 'DOMAIN-SUFFIX,youtube.kz'
 - 'DOMAIN-SUFFIX,youtube.la'
+- 'DOMAIN-SUFFIX,youtube.li'
 - 'DOMAIN-SUFFIX,youtube.lk'
 - 'DOMAIN-SUFFIX,youtube.lt'
 - 'DOMAIN-SUFFIX,youtube.lu'
@@ -849,6 +858,7 @@ payload:
 - 'DOMAIN-SUFFIX,youtube.tn'
 - 'DOMAIN-SUFFIX,youtube.tv'
 - 'DOMAIN-SUFFIX,youtube.ug'
+- 'DOMAIN-SUFFIX,youtubebrandcast.com'
 - 'DOMAIN-SUFFIX,youtubeeducation.com'
 - 'DOMAIN-SUFFIX,youtubefanfest.com'
 - 'DOMAIN-SUFFIX,youtubegaming.com'
@@ -859,6 +869,8 @@ payload:
 - 'DOMAIN-SUFFIX,youtubego.in'
 - 'DOMAIN-SUFFIX,youtubekids.com'
 - 'DOMAIN-SUFFIX,youtubemobilesupport.com'
+- 'DOMAIN-SUFFIX,youtubemusic.com'
+- 'DOMAIN-SUFFIX,youtubetv.com'
 - 'DOMAIN-SUFFIX,yt.be'
 - 'DOMAIN-SUFFIX,ytimg.com'
 - 'DOMAIN-SUFFIX,zukunftswerkstatt.de'

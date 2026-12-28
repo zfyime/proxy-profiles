@@ -2,12 +2,12 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-25 06:19:19
+# UPDATED: 2026-12-28 06:51:27
 # SOURCES: https://github.com/v2fly/domain-list-community
 # LICENSE: MIT
 # BEHAVIOR: classical
-# DOMAIN: 31
-# DOMAIN-SUFFIX: 30
+# DOMAIN: 32
+# DOMAIN-SUFFIX: 31
 
 payload:
 - 'DOMAIN,aicode.clients.google.com'
@@ -39,6 +39,7 @@ payload:
 - 'DOMAIN,notebooklm.googleapis.com'
 - 'DOMAIN,proactivebackend-pa.googleapis.com'
 - 'DOMAIN,robinfrontend-pa.googleapis.com'
+- 'DOMAIN,stitch.googleapis.com'
 - 'DOMAIN,webchannel-alkalimakersuite-pa.clients.google.com'
 - 'DOMAIN,webchannel-alkalimakersuite-pa.clients6.google.com'
 - 'DOMAIN-SUFFIX,ai.dev'
@@ -70,4 +71,5 @@ payload:
 - 'DOMAIN-SUFFIX,notebooklm.google.com'
 - 'DOMAIN-SUFFIX,opal.google'
 - 'DOMAIN-SUFFIX,opal.google.com'
+- 'DOMAIN-SUFFIX,stitch.google.com'
 - 'DOMAIN-SUFFIX,stitch.withgoogle.com'

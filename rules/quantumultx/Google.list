@@ -2,11 +2,11 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-25 06:19:20
+# UPDATED: 2026-12-28 06:51:27
 # SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Providers/Ruleset/Google.yaml https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Google.list https://raw.githubusercontent.com/LM-Firefly/Rules/master/Clash-RuleSet-Classical/PROXY/Google.yaml https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/Google.list https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/google.txt https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/ruleset/google.txt https://raw.githubusercontent.com/sve1r/Rules-For-Quantumult-X/develop/Rules/Services/Google.list
 # LICENSE: MIT; CC BY-SA 4.0; 未声明许可证; GPL-3.0
 # HOST: 1
-# HOST-SUFFIX: 852
+# HOST-SUFFIX: 864
 # HOST-KEYWORD: 7
 # IP-CIDR: 4
 # IP6-CIDR: 1
@@ -759,11 +759,15 @@ HOST-SUFFIX,youtube.co.hu,Google
 HOST-SUFFIX,youtube.co.id,Google
 HOST-SUFFIX,youtube.co.il,Google
 HOST-SUFFIX,youtube.co.in,Google
+HOST-SUFFIX,youtube.co.it,Google
 HOST-SUFFIX,youtube.co.jp,Google
 HOST-SUFFIX,youtube.co.ke,Google
 HOST-SUFFIX,youtube.co.kr,Google
 HOST-SUFFIX,youtube.co.ma,Google
+HOST-SUFFIX,youtube.co.me,Google
+HOST-SUFFIX,youtube.co.nl,Google
 HOST-SUFFIX,youtube.co.nz,Google
+HOST-SUFFIX,youtube.co.rs,Google
 HOST-SUFFIX,youtube.co.th,Google
 HOST-SUFFIX,youtube.co.tz,Google
 HOST-SUFFIX,youtube.co.ug,Google
@@ -776,6 +780,7 @@ HOST-SUFFIX,youtube.com.az,Google
 HOST-SUFFIX,youtube.com.bd,Google
 HOST-SUFFIX,youtube.com.bh,Google
 HOST-SUFFIX,youtube.com.by,Google
+HOST-SUFFIX,youtube.com.cy,Google
 HOST-SUFFIX,youtube.com.ee,Google
 HOST-SUFFIX,youtube.com.es,Google
 HOST-SUFFIX,youtube.com.gh,Google
@@ -784,6 +789,7 @@ HOST-SUFFIX,youtube.com.hn,Google
 HOST-SUFFIX,youtube.com.hr,Google
 HOST-SUFFIX,youtube.com.jm,Google
 HOST-SUFFIX,youtube.com.jo,Google
+HOST-SUFFIX,youtube.com.kh,Google
 HOST-SUFFIX,youtube.com.kw,Google
 HOST-SUFFIX,youtube.com.lb,Google
 HOST-SUFFIX,youtube.com.lv,Google
@@ -807,8 +813,10 @@ HOST-SUFFIX,youtube.fi,Google
 HOST-SUFFIX,youtube.fr,Google
 HOST-SUFFIX,youtube.ge,Google
 HOST-SUFFIX,youtube.gr,Google
+HOST-SUFFIX,youtube.hn,Google
 HOST-SUFFIX,youtube.hr,Google
 HOST-SUFFIX,youtube.hu,Google
+HOST-SUFFIX,youtube.id,Google
 HOST-SUFFIX,youtube.ie,Google
 HOST-SUFFIX,youtube.in,Google
 HOST-SUFFIX,youtube.iq,Google
@@ -819,6 +827,7 @@ HOST-SUFFIX,youtube.jp,Google
 HOST-SUFFIX,youtube.kr,Google
 HOST-SUFFIX,youtube.kz,Google
 HOST-SUFFIX,youtube.la,Google
+HOST-SUFFIX,youtube.li,Google
 HOST-SUFFIX,youtube.lk,Google
 HOST-SUFFIX,youtube.lt,Google
 HOST-SUFFIX,youtube.lu,Google
@@ -846,6 +855,7 @@ HOST-SUFFIX,youtube.soy,Google
 HOST-SUFFIX,youtube.tn,Google
 HOST-SUFFIX,youtube.tv,Google
 HOST-SUFFIX,youtube.ug,Google
+HOST-SUFFIX,youtubebrandcast.com,Google
 HOST-SUFFIX,youtubeeducation.com,Google
 HOST-SUFFIX,youtubefanfest.com,Google
 HOST-SUFFIX,youtubegaming.com,Google
@@ -856,6 +866,8 @@ HOST-SUFFIX,youtubego.id,Google
 HOST-SUFFIX,youtubego.in,Google
 HOST-SUFFIX,youtubekids.com,Google
 HOST-SUFFIX,youtubemobilesupport.com,Google
+HOST-SUFFIX,youtubemusic.com,Google
+HOST-SUFFIX,youtubetv.com,Google
 HOST-SUFFIX,yt.be,Google
 HOST-SUFFIX,ytimg.com,Google
 HOST-SUFFIX,zukunftswerkstatt.de,Google
