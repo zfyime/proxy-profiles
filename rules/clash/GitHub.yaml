@@ -2,13 +2,14 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-02 12:06:24
+# UPDATED: 2026-12-29 07:19:38
 # SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Github.list https://raw.githubusercontent.com/LM-Firefly/Rules/master/Clash-RuleSet-Classical/PROXY/Github.yaml https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/Github.list
 # LICENSE: MIT; CC BY-SA 4.0; 未声明许可证
 # BEHAVIOR: classical
 # DOMAIN: 28
 # DOMAIN-SUFFIX: 36
 # DOMAIN-KEYWORD: 1
+# DOMAIN-REGEX: 1
 
 payload:
 - 'DOMAIN,copilotprodattachments.blob.core.windows.net'
@@ -76,3 +77,4 @@ payload:
 - 'DOMAIN-SUFFIX,repo.new'
 - 'DOMAIN-SUFFIX,thegithubshop.com'
 - 'DOMAIN-KEYWORD,github'
+- 'DOMAIN-REGEX,^productionresultssa\d+\.blob\.core\.windows\.net$'

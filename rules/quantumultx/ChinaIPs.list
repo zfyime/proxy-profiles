@@ -2,10 +2,10 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-26 06:06:59
+# UPDATED: 2026-12-29 07:19:39
 # SOURCES: https://raw.githubusercontent.com/Hackl0us/GeoIP2-CN/release/CN-ip-cidr.txt https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/cncidr.txt https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/ruleset/cncidr.txt https://raw.githubusercontent.com/dler-io/Rules/main/Clash/Provider/Domestic%20IPs.yaml https://raw.githubusercontent.com/misakaio/chnroutes2/master/chnroutes.txt https://raw.githubusercontent.com/sve1r/Rules-For-Quantumult-X/develop/Rules/Region/ChinaIP.list
 # LICENSE: GPL-3.0; 未声明许可证; CC BY-SA 4.0; MIT
-# IP-CIDR: 12290
+# IP-CIDR: 12291
 # IP6-CIDR: 4968
 
 IP-CIDR,1.0.1.0/24,ChinaIPs
@@ -9695,6 +9695,7 @@ IP-CIDR,211.90.128.0/18,ChinaIPs
 IP-CIDR,211.90.192.0/20,ChinaIPs
 IP-CIDR,211.90.216.0/21,ChinaIPs
 IP-CIDR,211.90.224.0/19,ChinaIPs
+IP-CIDR,211.91.0.0/17,ChinaIPs
 IP-CIDR,211.91.0.0/18,ChinaIPs
 IP-CIDR,211.91.120.0/21,ChinaIPs
 IP-CIDR,211.91.128.0/18,ChinaIPs

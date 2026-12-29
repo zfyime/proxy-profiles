@@ -2,11 +2,11 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-28 06:51:27
+# UPDATED: 2026-12-29 07:19:39
 # SOURCES: https://github.com/v2fly/domain-list-community
 # LICENSE: MIT
 # HOST: 32
-# HOST-SUFFIX: 31
+# HOST-SUFFIX: 32
 
 HOST,aicode.clients.google.com,Gemini
 HOST,aicode.clients6.google.com,Gemini
@@ -58,6 +58,7 @@ HOST-SUFFIX,gemini.google.com,Gemini
 HOST-SUFFIX,gemini.gstatic.com,Gemini
 HOST-SUFFIX,gemma.ai,Gemini
 HOST-SUFFIX,generativeai.google,Gemini
+HOST-SUFFIX,google.ai,Gemini
 HOST-SUFFIX,jules.google,Gemini
 HOST-SUFFIX,jules.google.com,Gemini
 HOST-SUFFIX,labs.google,Gemini
